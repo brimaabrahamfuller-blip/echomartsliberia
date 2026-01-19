@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Live Shopping | Mìɔùn níìn Liberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+  <style>
+    .live-shopping-layout {
+      display: grid;
+      grid-template-columns: 1fr 350px;
+      gap: 2rem;
+      padding: 2rem;
+    }
+    .video-player-container {
+      background-color: var(--bg);
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .video-player-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: var(--radius-lg);
+    }
+    .live-badge {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: var(--error);
+      color: white;
+      padding: 5px 12px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .live-chat-panel {
+      background-color: var(--surface);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      height: calc(100vh - 200px);
+    }
+    .live-product-highlight {
+        border-top: 1px solid var(--border-color);
+        padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 100 100" width="36"><circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30,50 Q50,30 70,50 Q50,70 30,50" fill="currentColor"/></svg>
+        <span>Mìɔùn<span class="accent">níìn</span> Liberia</span>
+      </a>
+      <a href="index.html" class="accent">Back to Shop</a>
+    </nav>
+  </header>
+
+  <main class="live-shopping-layout">
+    <div class="video-player-container">
+      <img src="https://images.unsplash.com/photo-1551489186-cf8726f514f8?w=800" alt="Live stream host">
+      <span class="live-badge">● LIVE</span>
+    </div>
+
+    <div class="live-chat-panel">
+      <div class="messaging-header">
+        <h3>Live Chat & Products</h3>
+      </div>
+      <div class="chat-messages" style="height: auto;">
+        <div class="chat-message customer">
+          <div class="message-bubble">I love that dress!</div>
+        </div>
+         <div class="chat-message customer">
+          <div class="message-bubble">What is the price?</div>
+        </div>
+      </div>
+      <div class="live-product-highlight content-card">
+        <h4>Featured in Stream</h4>
+        <div class="product-management-card" style="margin-top: 1rem;">
+            <div class="pm-card-info" style="padding-bottom: 0;">
+              <h3 class="pm-card-title">Ankara Maxi Dress</h3>
+              <div class="pm-card-stats"><span>LRD 4,500</span></div>
+            </div>
+            <div class="pm-card-actions">
+              <button class="btn-primary" style="width: 100%;">Add to Cart</button>
+            </div>
+          </div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" placeholder="Ask a question...">
+        <button class="btn-primary"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="assets/js/live-shopping.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Content Security Policy -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' https://cdnjs.cloudflare.com;
+    style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
+    font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+    img-src 'self' https: data:;
+    connect-src 'self' http://localhost:3000;
+    frame-ancestors 'none';">
+
+  <title>Shop with a Friend | Echomart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/ai-assistant.css"/>
+</head>
+<body id="page-co-shopping">
+  <header>
+    <nav class="navbar">
+      <a href="../index.html" class="logo"><img src="../assets/imgAssets/Echomartlogo.jpg" alt="Echomart company logo"></a>
+      <div class="header-actions">
+        <a href="index.html" class="nav-icon-btn"><i class="fas fa-arrow-left"></i> Back to Shop</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section-padding-lg text-center">
+    <h1 class="page-title"><i class="fas fa-users"></i> Live Co-Shopping</h1>
+    <p class="text-secondary" style="max-width: 600px; margin: 0 auto 2rem;">
+      Invite a friend to shop with you in real-time. See their cursor, chat, and build a cart together.
+    </p>
+    
+    <div class="co-shopping-area" style="position: relative; height: 500px; background: var(--surface); border-radius: var(--radius-lg); border: 2px dashed var(--border-color); overflow: hidden; display: flex; align-items: center; justify-content: center;">
+        <p class="text-secondary">Shared Shopping Canvas</p>
+        
+        <!-- Mock Product in Shared Space -->
+        <div class="product-card" style="width: 200px; position: absolute; top: 20%; left: 20%;">
+            <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=400" style="width:100%; border-radius: 8px;">
+            <div style="padding: 10px;">
+                <h4>Liberian Print Dress</h4>
+                <p>LRD 8,500</p>
+            </div>
+        </div>
+    </div>
+
+    <div style="margin-top: 2rem;">
+        <button class="btn-primary" onclick="alert('Invite link copied!')"><i class="fas fa-link"></i> Copy Invite Link</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© 2024 Echomart. All Rights Reserved.</p>
+      <p>Designed & Managed by <a href="https://brillixtechhub.com" class="accent">BrillixTechHub</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/ai-assistant.js" defer></script>
+  <script src="assets/js/main.js" type="module" defer></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Affiliate Dashboard | Mìɔùn níìn Liberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="../../style.css"/>
+  <link rel="stylesheet" href="../../assets/css/dashboard.css"/>
+</head>
+<body id="page-affiliate-dashboard">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="../../index.html" class="logo"><span>Mìɔùn<span class="accent">níìn</span></span></a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li class="active"><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="links.html"><i class="fas fa-link"></i> My Links</a></li>
+          <li><a href="payouts.html"><i class="fas fa-wallet"></i> Payouts</a></li>
+          <li><a href="settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1 id="welcome-message">Welcome, Affiliate!</h1>
+      </header>
+
+      <section class="dashboard-overview">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-mouse-pointer"></i></div>
+          <div class="stat-info"><span class="stat-title">Total Clicks</span><span id="total-clicks" class="stat-value">...</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-shopping-cart"></i></div>
+          <div class="stat-info"><span class="stat-title">Total Sales</span><span id="total-sales" class="stat-value">...</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="color: var(--success);"><i class="fas fa-dollar-sign"></i></div>
+          <div class="stat-info"><span class="stat-title">Total Earnings</span><span id="total-earnings" class="stat-value">...</span></div>
+        </div>
+      </section>
+
+      <section class="content-card referral-link-box">
+        <h2>Your Referral Link</h2>
+        <div class="referral-input-group">
+          <input type="text" id="referral-link" readonly>
+          <button id="copy-link-btn" class="btn-primary">Copy</button>
+        </div>
+      </section>
+
+      <div class="analytics-grid">
+        <section class="content-card">
+          <h2>Leaderboard</h2>
+          <table class="data-table">
+            <thead><tr><th>Rank</th><th>Affiliate</th><th>Sales</th></tr></thead>
+            <tbody id="leaderboard-body">
+              <!-- Leaderboard will be rendered here -->
+            </tbody>
+          </table>
+        </section>
+
+        <section class="content-card">
+          <h2>My Tier</h2>
+          <div class="tier-card">
+            <div class="tier-header">
+              <h3 id="current-tier-name">...</h3>
+              <span id="current-tier-commission">...</span>
+            </div>
+            <div class="tier-progress">
+              <div id="tier-progress-bar" class="tier-progress-bar"></div>
+            </div>
+            <p id="tier-progress-text" class="tier-progress-text">...</p>
+          </div>
+          <div class="tier-info">
+            <h4>Tier Benefits:</h4>
+            <ul>
+              <li><strong>Bronze:</strong> 5% Commission</li>
+              <li><strong>Silver:</strong> 7% Commission + Early Access</li>
+              <li><strong>Gold:</strong> 10% Commission + Early Access + Bonus Payouts</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <footer class="dashboard-footer">
+    <p>© 2024 Mìɔùn níìn Affiliate Program. All Rights Reserved.</p>
+    <nav>
+      <a href="#">Program Policy</a>
+      <a href="#">Support</a>
+    </nav>
+  </footer>
+
+  <script src="../../assets/js/affiliate-dashboard.js"></script>
+</body>
+</html>

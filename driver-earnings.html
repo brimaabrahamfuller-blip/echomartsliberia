@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Earnings | Driver Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-driver-earnings">
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header"><a href="index.html" class="logo"><span>Mìɔùn<span class="accent">níìn</span></span></a></div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="driver-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li class="active"><a href="driver-earnings.html"><i class="fas fa-dollar-sign"></i> Earnings</a></li>
+          <li><a href="driver-performance.html"><i class="fas fa-chart-line"></i> Performance</a></li>
+          <li><a href="driver-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer"><a href="driver-login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></div>
+    </aside>
+    <main class="dashboard-content">
+      <header class="dashboard-header"><h1>My Earnings</h1></header>
+      <section class="dashboard-overview">
+        <div class="stat-card">
+          <div class="stat-info"><span class="stat-title">This Week</span><span id="week-earnings" class="stat-value">...</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-info"><span class="stat-title">This Month</span><span id="month-earnings" class="stat-value">...</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-info"><span class="stat-title">All Time</span><span id="all-time-earnings" class="stat-value">...</span></div>
+        </div>
+      </section>
+      <section class="content-card">
+        <h2>Payout History</h2>
+        <table class="data-table">
+          <thead><tr><th>Date</th><th>Amount</th><th>Status</th></tr></thead>
+          <tbody id="payouts-tbody"></tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+  <footer class="dashboard-footer">
+    <p>© 2024 Mìɔùn níìn Driver Network. All Rights Reserved.</p>
+    <nav><a href="#">Payout Policy</a><a href="#">Support</a></nav>
+  </footer>
+  <script src="assets/js/driver.js"></script>
+</body>
+</html>

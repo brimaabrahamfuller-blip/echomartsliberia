@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mìɔùn níìn Liberia - Payment</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/catalog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <svg viewBox="0 0 100 100" width="36"><circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30,50 Q50,30 70,50 Q50,70 30,50" fill="currentColor"/></svg>
+                    <span>Mìɔùn<span class="accent">níìn</span></span>
+                </a>
+                <a href="checkout.html" class="accent">Back to Checkout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section-padding">
+        <div class="checkout-grid">
+            <section>
+                <h1>Payment</h1>
+                <p class="text-secondary">All transactions are secure and encrypted.</p>
+
+                <div class="payment-options-grid">
+                    <div class="payment-option active">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Mobile Money</span>
+                    </div>
+                    <div class="payment-option">
+                        <i class="far fa-credit-card"></i>
+                        <span>Credit Card</span>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-top: 2rem;">
+                    <h3>Mobile Money Details</h3>
+                    <p class="text-secondary">A prompt will be sent to your phone to complete payment.</p>
+                    <label for="momo-number">Phone Number</label>
+                    <input type="tel" id="momo-number" placeholder="077 / 088 / 055...">
+                    <div class="momo-providers">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/MTN_Logo.svg/1200px-MTN_Logo.svg.png" alt="MTN Mobile Money" class="momo-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Orange_logo.svg/1200px-Orange_logo.svg.png" alt="Orange Money" class="momo-logo">
+                    </div>
+                </div>
+            </section>
+
+            <aside class="card">
+                <h3>Order Summary</h3>
+                <div id="checkout-items"></div>
+                <div style="margin-top:12px">
+                    <div>Subtotal: <strong id="checkout-subtotal">LRD 0</strong></div>
+                    <div>Delivery: <strong id="checkout-delivery">LRD 0</strong></div>
+                    <div style="margin-top:8px; font-size: 1.2rem;">Total: <strong id="checkout-total">LRD 0</strong></div>
+                </div>
+                <button id="place-order" class="btn-primary" style="width:100%;margin-top:12px">Pay Now</button>
+            </aside>
+        </div>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // This is a simplified version. In a real app, this would be part of the main app logic.
+        document.addEventListener('DOMContentLoaded', () => {
+            const lastOrder = JSON.parse(localStorage.getItem('lastOrder') || '{}');
+            if (lastOrder && lastOrder.total) {
+                document.getElementById('checkout-subtotal').textContent = 'LRD ' + (lastOrder.subtotal || 0).toLocaleString();
+                document.getElementById('checkout-delivery').textContent = 'LRD ' + (lastOrder.delivery || 0).toLocaleString();
+                document.getElementById('checkout-total').textContent = 'LRD ' + (lastOrder.total || 0).toLocaleString();
+            }
+        });
+    </script>
+</body>
+</html>

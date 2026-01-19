@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shop The Look | Mìɔùn níìn Liberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/catalog.css"/>
+  <style>
+    .shop-the-look-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+    .look-image-container img {
+      width: 100%;
+      border-radius: var(--radius-lg);
+    }
+    .look-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem;
+      background: var(--surface-alt);
+      border-radius: var(--radius-md);
+      margin-bottom: 1rem;
+    }
+    .look-item img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 100 100" width="36"><circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30,50 Q50,30 70,50 Q50,70 30,50" fill="currentColor"/></svg>
+        <span>Mìɔùn<span class="accent">níìn</span> Liberia</span>
+      </a>
+      <a href="index.html" class="accent">Back to Shop</a>
+    </nav>
+  </header>
+
+  <main class="container section-padding">
+    <div style="text-align: center; margin-bottom: 2rem;">
+        <h1>Shop The Look: Urban Explorer</h1>
+        <p class="text-secondary">Get the complete outfit with one click.</p>
+    </div>
+
+    <div class="shop-the-look-layout">
+      <div class="look-image-container">
+        <img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?w=800" alt="Model wearing the full look">
+      </div>
+
+      <div class="look-items-panel">
+        <div class="card">
+            <h3>Items in this Look</h3>
+            <div class="look-item">
+                <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=200" alt="Casual Shirt">
+                <div>
+                    <strong>Lib Casual Shirt</strong>
+                    <p>LRD 1,800</p>
+                </div>
+            </div>
+            <div class="look-item">
+                <img src="https://images.unsplash.com/photo-1605192554704-7a8d5b713a1e?w=200" alt="Chino Pants">
+                <div>
+                    <strong>Urban Chinos</strong>
+                    <p>LRD 3,200</p>
+                </div>
+            </div>
+            <div class="look-item">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200" alt="Sneakers">
+                <div>
+                    <strong>Classic Sneakers</strong>
+                    <p>LRD 5,500</p>
+                </div>
+            </div>
+
+            <hr style="margin: 1.5rem 0; border-color: var(--border-color);">
+            <div style="font-size: 1.2rem; font-weight: 600; margin-bottom: 1rem;">
+                Total: LRD 10,500
+            </div>
+            <button class="btn-primary" style="width: 100%;">Add Full Look to Cart</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Affiliate Program | Echomart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body id="page-affiliate-signup">
+
+  <header>
+    <nav class="navbar">
+      <a href="../../index.html" class="logo"><img src="../../assets/imgAssets/Echomartlogo.jpg" alt="Echomart Logo" style="height: 40px;"></a>
+      <a href="affiliate-login.html" class="accent">Affiliate Login</a>
+    </nav>
+  </header>
+
+  <main class="container section-padding" style="display: flex; justify-content: center; align-items: center; min-height: 80vh;">
+    <div class="signup-box">
+      <h1 style="text-align: center; margin-bottom: 0.5rem;">Join Our Affiliate Program</h1>
+      <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">Earn commissions by promoting the best of Liberian fashion.</p>
+      
+      <form id="affiliate-signup-form">
+        <label for="contact-name">Your Full Name</label>
+        <input type="text" id="contact-name" name="contact-name" required placeholder="e.g., John Doe">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required placeholder="you@example.com">
+
+        <label for="password">Create Password</label>
+        <input type="password" id="password" name="password" required placeholder="Create a strong password">
+
+        <label for="social-media">Your Primary Social Media (e.g., Instagram Handle)</label>
+        <input type="text" id="social-media" name="social-media" required placeholder="@yourprofile">
+
+        <label for="payment-info">Mobile Money Number for Payouts</label>
+        <input type="tel" id="payment-info" name="payment-info" required placeholder="077 / 088 / 055...">
+
+        <div style="display: flex; align-items: center; gap: 0.5rem; margin: 1rem 0;">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms" style="margin: 0;">I agree to the <a href="affiliate-terms.html" class="accent">Affiliate Terms</a></label>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width: 100%;">Apply to Join</button>
+      </form>
+    </div>
+  </main>
+
+  <script type="module" src="assets/js/affiliate-signup.js"></script>
+</body>
+</html>

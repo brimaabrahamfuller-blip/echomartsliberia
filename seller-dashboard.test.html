@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Seller Dashboard Unit Tests | Mìɔùn níìn Liberia</title>
+    <link rel="stylesheet" href="../style.css"/>
+    <link rel="stylesheet" href="../assets/css/dashboard.css"/>
+</head>
+<body id="page-seller-dashboard">
+
+    <h1>Unit Tests for Seller Dashboard</h1>
+    <p>Open the browser console to see the test results.</p>
+
+    <div class="dashboard-layout" style="display: none;">
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="logo">
+                    <span>Mìɔùn<span class="accent">níìn</span></span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="seller-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="seller-products.html"><i class="fas fa-box-open"></i> Products</a></li>
+                    <li><a href="seller-orders.html"><i class="fas fa-receipt"></i> Orders</a></li>
+                    <li><a href="seller-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </div>
+        </aside>
+
+        <main class="dashboard-content">
+            <header class="dashboard-header">
+                <h1 id="welcome-message">Loading Dashboard...</h1>
+                <div class="header-actions">
+                    <a href="seller-add-product.html" class="btn-primary"><i class="fas fa-plus"></i> Add New Product</a>
+                </div>
+            </header>
+
+            <section class="dashboard-overview" id="kpi-overview">
+                <!-- KPIs will be rendered here by JS -->
+            </section>
+
+            <div class="dashboard-grid">
+                <section class="content-card">
+                    <h2><i class="fas fa-receipt"></i> Recent Orders</h2>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Total</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recent-orders-body">
+                            <!-- Recent orders will be rendered here by JS -->
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="content-card">
+                    <h2><i class="fas fa-exclamation-triangle" style="color: var(--warning);"></i> Low Stock Alerts</h2>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Stock</th>
+                            </tr>
+                        </thead>
+                        <tbody id="low-stock-body">
+                            <!-- Low stock items will be rendered here by JS -->
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+        </main>
+    </div>
+
+<script src="../assets/js/main.js"></script>
+<script>
+// --- Test Suite for Seller Dashboard ---
+
+const runTests = async () => {
+    console.group('Seller Dashboard Tests');
+
+    // --- Mocking ---
+    const mockSession = { id: 'seller-123', businessName: 'Test Seller' };
+    const mockAnalytics = {
+        kpis: { revenue: '500000', orders: '150', unitsSold: '300' },
+        topProducts: [
+            { name: 'Test Product 1', unitsSold: 50, revenue: '100000' },
+            { name: 'Test Product 2', unitsSold: 40, revenue: '80000' },
+        ],
+        lowStockProducts: [
+            { name: 'Low Stock Item', stock: 3 },
+        ],
+        recentOrders: [
+            { id: 'order-001', customerName: 'John Doe', total: '25000', status: 'Processing' },
+        ]
+    };
+
+    // Mock localStorage
+    let storage = {};
+    window.localStorage = {
+        getItem: key => storage[key] || null,
+        setItem: (key, value) => storage[key] = value,
+        removeItem: key => delete storage[key],
+        clear: () => storage = {},
+    };
+
+    // Mock fetch
+    const originalFetch = window.fetch;
+    window.fetch = (url) => {
+        console.log(`[Test] Intercepted fetch for: ${url}`);
+        if (url.includes('/api/sellers/seller-123/analytics')) {
+            return Promise.resolve({
+                ok: true,
+                json: () => Promise.resolve(mockAnalytics),
+            });
+        }
+        return originalFetch(url);
+    };
+
+    // --- Test 1: Redirect if not logged in ---
+    console.group('Test 1: Redirect if not logged in');
+    localStorage.clear();
+    const originalRedirect = window.location.href;
+    let redirected = false;
+    Object.defineProperty(window, 'location', {
+        writable: true,
+        value: { ...window.location, href: (url) => { redirected = url; console.log(`Redirected to: ${url}`) } },
+    });
+    await MiouniinApp.initSellerDashboard();
+    if (redirected && redirected.includes('seller-login.html')) {
+        console.log('%cPASS: Redirects to login page when no session is found.', 'color: green');
+    } else {
+        console.error('%cFAIL: Did not redirect to login page.', 'color: red');
+    }
+    window.location.href = originalRedirect; // Restore original href
+    console.groupEnd();
+
+
+    // --- Test 2: Dashboard Initialization with Session ---
+    console.group('Test 2: Dashboard Initialization with Session');
+    localStorage.setItem('sellerSession', JSON.stringify(mockSession));
+    
+    await MiouniinApp.initSellerDashboard();
+
+    // Check welcome message
+    const welcomeMsg = document.getElementById('welcome-message').textContent;
+    if (welcomeMsg === `Welcome, ${mockSession.businessName}!`) {
+        console.log('%cPASS: Welcome message is correctly displayed.', 'color: green');
+    } else {
+        console.error(`%cFAIL: Welcome message is incorrect. Expected "Welcome, ${mockSession.businessName}!", got "${welcomeMsg}"`, 'color: red');
+    }
+
+    // Check KPIs
+    const kpiCards = document.querySelectorAll('#kpi-overview .stat-card');
+    if (kpiCards.length === 3) {
+        console.log('%cPASS: 3 KPI cards are rendered.', 'color: green');
+        const revenue = kpiCards[0].querySelector('.stat-value').textContent;
+        if (revenue.includes('500,000')) {
+             console.log('%cPASS: Revenue KPI is correct.', 'color: green');
+        } else {
+             console.error(`%cFAIL: Revenue KPI is incorrect. Got "${revenue}"`, 'color: red');
+        }
+    } else {
+        console.error(`%cFAIL: Expected 3 KPI cards, but found ${kpiCards.length}.`, 'color: red');
+    }
+
+    // Check Recent Orders
+    const recentOrdersRows = document.querySelectorAll('#recent-orders-body tr');
+    if (recentOrdersRows.length === 1) {
+        console.log('%cPASS: Recent orders table has 1 row.', 'color: green');
+        const customerName = recentOrdersRows[0].cells[1].textContent;
+        if (customerName === 'John Doe') {
+            console.log('%cPASS: Recent order customer name is correct.', 'color: green');
+        } else {
+            console.error(`%cFAIL: Recent order customer name is incorrect. Got "${customerName}"`, 'color: red');
+        }
+    } else {
+        console.error(`%cFAIL: Expected 1 row in recent orders, but found ${recentOrdersRows.length}.`, 'color: red');
+    }
+
+    // Check Low Stock Alerts
+    const lowStockRows = document.querySelectorAll('#low-stock-body tr');
+    if (lowStockRows.length === 1) {
+        console.log('%cPASS: Low stock alerts table has 1 row.', 'color: green');
+        const stock = lowStockRows[0].cells[1].textContent;
+        if (stock === '3') {
+            console.log('%cPASS: Low stock alert stock amount is correct.', 'color: green');
+        } else {
+            console.error(`%cFAIL: Low stock alert stock amount is incorrect. Got "${stock}"`, 'color: red');
+        }
+    } else {
+        console.error(`%cFAIL: Expected 1 row in low stock alerts, but found ${lowStockRows.length}.`, 'color: red');
+    }
+
+    console.groupEnd();
+
+
+    console.groupEnd();
+};
+
+document.addEventListener('DOMContentLoaded', runTests);
+
+</script>
+</body>
+</html>

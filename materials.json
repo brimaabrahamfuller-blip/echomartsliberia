@@ -1,0 +1,14 @@
+[
+  {
+    "id": "mat-1",
+    "name": "Country Cloth (1 yard)",
+    "price": 1500,
+    "supplier": "Liberian Weavers Co-op"
+  },
+  {
+    "id": "mat-2",
+    "name": "Genuine Leather (Square Foot)",
+    "price": 2500,
+    "supplier": "West Africa Tannery"
+  }
+]

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echomart Admin | Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-login-body">
+    <div class="login-container">
+        <div class="login-header">
+            <!-- Adjust path if your logo is stored differently -->
+            <img src="../assets/imgAssets/Echomartlogo.jpg" alt="Echomart Logo" class="admin-logo">
+            <h2>Admin Portal</h2>
+            <p>Please sign in to continue</p>
+        </div>
+        <form id="login-form">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <div class="input-icon">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="email" placeholder="admin@echomart.com" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="input-icon">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+            </div>
+            <button type="submit" class="btn-primary btn-block">Sign In</button>
+        </form>
+        <div id="login-message"></div>
+        <p class="back-link"><a href="../index.html">&larr; Back to Store</a></p>
+    </div>
+    <script src="js/admin.js"></script>
+</body>
+</html>

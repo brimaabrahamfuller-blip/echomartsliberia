@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Men's Pants | Modern Collection</title>
+    <link rel="icon" href="https://example.com/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="assets/css/ai-assistant.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container container">
+            <a href="index.html" class="logo">Mìɔùn<span>níìn</span></a>
+            <div class="search-bar">
+                <input type="search" placeholder="Search for products or ask AI...">
+                <div class="search-icons">
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-microphone" id="voice-search"></i>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <a href="signup.html" class="btn btn-signup">Sign Up / Log In</a>
+                <a href="cart.html" class="nav-icon"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+            <div class="hero-inner">
+                <h1>Men's Pants</h1>
+                <p>Comfortable and stylish pants for every occasion.</p>
+            </div>
+        </section>
+
+        <section class="products">
+            <h2 class="section-title">Pants & Bottoms</h2>
+            <div class="product-grid"></div>
+        </section>
+
+        <section class="ai-grid">
+            <h2 class="section-title">AI Picks for You</h2>
+            <div id="aiRecommendationGrid" class="ai-grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h4>Mìɔùn níìn</h4>
+                <p>Elevating fashion with premium selections and innovative technology for a stylish future.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="men.html">Men</a></li>
+                    <li><a href="women.html">Women</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const vs = document.getElementById('voice-search'); if(vs) vs.addEventListener('click', ()=>alert('Voice search activated (demo)'));
+            if (window._miounii && typeof window._miounii.renderProducts === 'function') {
+                window._miounii.renderProducts({ container: '.product-grid', filter: 'Pants' });
+            }
+        });
+    </script>
+    <script src="assets/js/ai-assistant.js"></script>
+</body>
+</html>

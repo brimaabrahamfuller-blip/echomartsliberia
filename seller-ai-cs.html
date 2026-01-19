@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Customer Service | Seller Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-seller-ai-cs">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <svg viewBox="0 0 100 100" width="36"><circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30,50 Q50,30 70,50 Q50,70 30,50" fill="currentColor"/></svg>
+          <span>Mìɔùn<span class="accent">níìn</span></span>
+        </a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="seller-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="seller-products.html"><i class="fas fa-box-open"></i> Products</a></li>
+          <li><a href="seller-orders.html"><i class="fas fa-receipt"></i> Orders</a></li>
+          <li><a href="seller-promotions.html"><i class="fas fa-tags"></i> Promotions</a></li>
+          <li><a href="seller-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+          <li><a href="seller-advertising.html"><i class="fas fa-bullhorn"></i> Advertising</a></li>
+          <li><a href="seller-financing.html"><i class="fas fa-hand-holding-usd"></i> Financing</a></li>
+          <li><a href="seller-collaboration.html"><i class="fas fa-handshake"></i> Collaborate</a></li>
+          <li><a href="seller-messaging.html"><i class="fas fa-comments"></i> Messages</a></li>
+          <li class="active"><a href="seller-ai-cs.html"><i class="fas fa-headset"></i> AI Customer Service</a></li>
+          <li><a href="seller-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="seller-logout.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>AI Customer Service</h1>
+      </header>
+
+      <section class="dashboard-overview">
+        <div class="stat-card">
+          <div class="stat-icon" style="color: var(--primary);"><i class="fas fa-comments"></i></div>
+          <div class="stat-info">
+            <span class="stat-title">Chats Handled (24h)</span>
+            <span class="stat-value">142</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="color: var(--success);"><i class="fas fa-check-circle"></i></div>
+          <div class="stat-info">
+            <span class="stat-title">Resolution Rate</span>
+            <span class="stat-value">92%</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="color: var(--secondary);"><i class="fas fa-user-clock"></i></div>
+          <div class="stat-info">
+            <span class="stat-title">Avg. Response Time</span>
+            <span class="stat-value">0.8s</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <form id="ai-cs-form">
+          <!-- Behavior Configuration -->
+          <div class="settings-section">
+            <h2>Behavior Configuration</h2>
+            <div class="form-group">
+              <label for="welcome-message">AI Welcome Message</label>
+              <input type="text" id="welcome-message" value="Hello! I'm the AI assistant for Monrovia Fashion House. How can I help you today?">
+            </div>
+            <div class="form-group">
+              <label for="faq-response">Automated FAQ Response (for "shipping")</label>
+              <textarea id="faq-response" rows="3">We offer standard delivery within 2-3 business days and express drone delivery within 24 hours in select areas.</textarea>
+            </div>
+          </div>
+
+          <!-- Voice & Call Settings -->
+          <div class="settings-section">
+            <h2>Voice & Call Settings</h2>
+            <div class="toggle-group">
+              <label for="enable-voice">Enable Voice Chat</label>
+              <div class="toggle-switch">
+                <input type="checkbox" id="enable-voice" checked>
+                <label for="enable-voice"></label>
+              </div>
+            </div>
+            <div class="toggle-group">
+              <label for="enable-calls">Accept Incoming Calls</label>
+              <div class="toggle-switch">
+                <input type="checkbox" id="enable-calls">
+                <label for="enable-calls"></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Save AI Settings</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

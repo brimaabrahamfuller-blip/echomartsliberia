@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Shirts | Modern Collection</title>
+    <link rel="icon" href="https://example.com/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="assets/css/ai-assistant.css">
+    <!-- page-specific inline styles removed; using unified style.css -->
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Mìɔùn<span>níìn</span></a>
+            <div class="search-bar">
+                <input type="search" placeholder="Search for products or ask AI...">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-microphone" id="voice-search"></i>
+            </div>
+            <div class="nav-links">
+                <a href="men.html" class="active">Men</a>
+                <a href="women.html">Women</a>
+                <a href="kids.html">Kids</a>
+                <a href="accessories.html">Accessories</a>
+                <a href="today.html">Today's Classic</a>
+            </div>
+            <div class="nav-icons">
+                <a href="signup.html" class="btn-signup">Sign Up / Log In</a>
+                <a href="wishlist.html" class="nav-icon"><i class="far fa-heart"></i></a>
+                <a href="cart.html" class="nav-icon"><i class="fas fa-shopping-cart"></i><span class="cart-count">3</span></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Men's Shirts</h1>
+            <p>Elevate your wardrobe with Liberia's premium shirts, crafted with style and AI innovation.</p>
+            <button class="btn">Shop Now</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Category Navigation -->
+        <div class="category-nav">
+            <a href="men.html" class="category-item">All</a>
+            <a href="tshirts.html" class="category-item">T-Shirts</a>
+            <a href="shirts.html" class="category-item active">Shirts</a>
+            <a href="pants.html" class="category-item">Pants</a>
+            <a href="jeans.html" class="category-item">Jeans</a>
+            <a href="jackets.html" class="category-item">Jackets</a>
+            <a href="shoes.html" class="category-item">Shoes</a>
+            <a href="accessories.html" class="category-item">Accessories</a>
+        </div>
+
+        <!-- Filters and Sorting -->
+        <div class="filters">
+            <div class="filter-group">
+                <button class="filter-btn active">All Shirts</button>
+                <button class="filter-btn">New Arrivals</button>
+                <button class="filter-btn">On Sale</button>
+                <button class="filter-btn">Bestsellers</button>
+            </div>
+            <div class="filter-group">
+                <span>Sort by:</span>
+                <select class="sort-select">
+                    <option>Featured</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Newest</option>
+                    <option>Customer Rating</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" alt="Men's Casual Shirt" class="product-image">
+                <span class="product-badge">New</span>
+                <div class="product-info">
+                    <h3 class="product-title">Lib Casual Shirt</h3>
+                    <div class="product-price">
+                        <span class="current-price">LRD1800</span>
+                        <span class="original-price">LRD2500</span>
+                        <span class="discount-badge">28% OFF</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <div class="wishlist-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1605714003811-92bcbe2d9a53?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" alt="Men's Formal Shirt" class="product-image">
+                <span class="product-badge">Sale</span>
+                <div class="product-info">
+                    <h3 class="product-title">Premium Formal Shirt</h3>
+                    <div class="product-price">
+                        <span class="current-price">LRD3500</span>
+                        <span class="original-price">LRD4500</span>
+                        <span class="discount-badge">22% OFF</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <div class="wishlist-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1575571447680-3e5e6e1fd8e7?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" alt="Men's Patterned Shirt" class="product-image">
+                <span class="product-badge">Best</span>
+                <div class="product-info">
+                    <h3 class="product-title">Patterned Slim-Fit Shirt</h3>
+                    <div class="product-price">
+                        <span class="current-price">LRD2800</span>
+                        <span class="original-price">LRD3500</span>
+                        <span class="discount-badge">20% OFF</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <div class="wishlist-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Recommendations Section -->
+        <section class="ai-recommendations">
+            <h2 class="section-title">AI-Powered Shirt Recommendations</h2>
+            <div class="ai-recommendation-grid" id="aiRecommendationGrid">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Mìɔùn níìn</h3>
+                <p>Elevating fashion with premium selections and innovative technology for a stylish future.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="men.html">Men</a></li>
+                    <li><a href="women.html">Women</a></li>
+                    <li><a href="kids.html">Kids</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="shipping.html">Shipping Policy</a></li>
+                    <li><a href="returns.html">Returns & Refunds</a></li>
+                    <li><a href="track.html">Track Order</a></li>
+                    <li><a href="size-guide.html">Size Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Market Street, Monrovia</li>
+                    <li><i class="fas fa-phone"></i> +231 77 123 456</li>
+                    <li><i class="fas fa-envelope"></i> info@miouniiliberia.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Mìɔùn níìn. All Rights Reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Voice Search Simulation
+        document.getElementById('voice-search').addEventListener('click', function() {
+            alert('Voice search activated! Speak now... (Simulation for advanced voice tech)');
+        });
+
+        // AI Recommendations Logic
+        document.addEventListener('DOMContentLoaded', function() {
+            const aiRecommendationGrid = document.getElementById('aiRecommendationGrid');
+            const sampleRecommendations = [
+                { title: "Elegant Dress Shirt", price: "LRD4000", originalPrice: "LRD5000", image: "https://images.unsplash.com/photo-1605714003811-92bcbe2d9a53?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80", reason: "Based on your formal wear interest" },
+                { title: "Casual Button-Up", price: "LRD2000", image: "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80", reason: "Recommended for everyday style" },
+                { title: "Floral Print Shirt", price: "LRD3000", originalPrice: "LRD3800", image: "https://images.unsplash.com/photo-1575571447680-3e5e6e1fd8e7?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80", reason: "Trending pattern for shirts" }
+            ];
+
+            function renderRecommendations(recommendations) {
+                aiRecommendationGrid.innerHTML = '';
+                recommendations.forEach(item => {
+                    const card = document.createElement('div');
+                    card.className = 'ai-recommendation-card';
+                    card.innerHTML = `
+                        <div class="ai-recommendation-img">
+                            <img src="${item.image}" alt="${item.title}" loading="lazy">
+                            <span class="ai-recommendation-badge">AI Pick</span>
+                        </div>
+                        <div class="ai-recommendation-info">
+                            <h3 class="ai-recommendation-title">${item.title}</h3>
+                            <p class="ai-recommendation-price">${item.price}${item.originalPrice ? `<span class="original-price">${item.originalPrice}</span>` : ''}</p>
+                            <p class="ai-recommendation-reason">Why: ${item.reason}</p>
+                        </div>
+                    `;
+                    aiRecommendationGrid.appendChild(card);
+                });
+            }
+
+            renderRecommendations(sampleRecommendations); // Simulate AI
+        });
+    </script>
+    <script>
+        // Initialize category rendering for Shirts using shared renderer
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window._miounii && typeof window._miounii.renderProducts === 'function') {
+                window._miounii.renderProducts({ container: '.product-grid', filter: 'Shirts' });
+            }
+        });
+    </script>
+    <script src="assets/js/ai-assistant.js"></script>
+</body>
+</html>

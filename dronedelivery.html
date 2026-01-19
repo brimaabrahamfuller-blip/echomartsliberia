@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Future Logistics | EchoMartsLiberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <style>
+    .drone-status-card {
+        background: var(--surface);
+        border-radius: var(--radius-lg);
+        padding: 2rem;
+        max-width: 500px;
+        margin: 2rem auto;
+        box-shadow: var(--shadow-lg);
+        border: 1px solid var(--border-color);
+    }
+    .status-step { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; opacity: 0.5; }
+    .status-step.active { opacity: 1; font-weight: bold; color: var(--primary); }
+    .status-step i { width: 24px; text-align: center; }
+    .countdown { font-size: 2.5rem; font-weight: 700; text-align: center; margin: 1rem 0; font-family: monospace; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="../index.html" class="logo"><img src="../assets/imgAssets/Echomartlogo.jpg" alt="EchoMartsLiberia Logo" style="height: 40px;"></a>
+      <a href="index.html" class="accent">Back to Shop</a>
+    </nav>
+  </header>
+
+  <main class="container section-padding" style="text-align: center;">
+    <h1><i class="fas fa-rocket"></i> Future Roadmap: Drone Logistics</h1>
+    <p class="text-secondary">We are building the infrastructure for autonomous delivery in Monrovia. Coming 2025.</p>
+    
+    <!-- Investor / Interest Capture -->
+    <div class="content-card" style="max-width: 600px; margin: 2rem auto;">
+        <h3>Join the Waitlist</h3>
+        <p class="text-secondary">Interested in being a beta tester for our drone delivery pilot program?</p>
+        <button class="btn-primary" style="margin-top: 1rem;" onclick="alert('Thank you for your interest! We will notify you when the pilot begins.')">
+            <i class="fas fa-envelope"></i> Notify Me
+        </button>
+    </div>
+
+    <!-- Roadmap Visualization (Static, not fake interactive) -->
+    <div class="drone-status-card">
+        <h3>Development Stages</h3>
+        
+        <div class="status-step active">
+            <i class="fas fa-check-circle"></i> Phase 1: Infrastructure Planning
+        </div>
+        <div class="status-step">
+            <i class="fas fa-circle"></i> Phase 2: Regulatory Approval
+        </div>
+        <div class="status-step">
+            <i class="fas fa-circle"></i> Phase 3: Beta Testing (Monrovia)
+        </div>
+        <div class="status-step">
+            <i class="fas fa-circle"></i> Phase 4: Public Launch
+        </div>
+    </div>
+  </main>
+
+</body>
+</html>

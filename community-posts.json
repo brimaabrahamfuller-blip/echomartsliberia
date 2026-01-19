@@ -1,0 +1,64 @@
+[
+  {
+    "postId": "post-ai-1",
+    "user": {
+      "name": "Echomart Guides",
+      "avatar": "assets/imgAssets/Echomartlogo.jpg"
+    },
+    "title": "How to Use Echomart",
+    "mediaUrl": "https://videos.pexels.com/video-files/4434246/4434246-hd_1280_720_25fps.mp4",
+    "mediaType": "video",
+    "caption": "Welcome to Echomart! This quick guide shows you how to browse categories, search for products, and use our quick view feature to shop smarter and faster. Happy shopping!",
+    "likes": 289,
+    "comments": [
+      { "user": "Fatu J.", "text": "This is so helpful, thank you!" }
+    ],
+    "taggedProductId": null
+  },
+  {
+    "postId": "post-ai-2",
+    "user": {
+      "name": "Echomart Guides",
+      "avatar": "assets/imgAssets/Echomartlogo.jpg"
+    },
+    "title": "How to Be an Affiliate Influencer",
+    "mediaUrl": "https://videos.pexels.com/video-files/4691567/4691567-hd_1280_720_25fps.mp4",
+    "mediaType": "video",
+    "caption": "Ready to earn with Echomart? Our affiliate program is perfect for influencers. Learn how to sign up, get your unique referral link, and start earning commissions today.",
+    "likes": 412,
+    "comments": [
+      { "user": "Kollie T.", "text": "Just signed up! So excited." },
+      { "user": "Sia G.", "text": "What are the commission rates?" }
+    ],
+    "taggedProductId": null
+  },
+  {
+    "postId": "post-1",
+    "user": {
+      "name": "Fatu Jalloh",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop"
+    },
+    "mediaUrl": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=500&auto=format&fit=crop",
+    "mediaType": "image",
+    "caption": "Absolutely in love with my new Ankara Maxi Dress from Monrovia Fashion House! The quality is amazing. ✨",
+    "likes": 152,
+    "comments": [
+      { "user": "Kimmie W.", "text": "Looks stunning on you!" },
+      { "user": "Monrovia Fashion House", "text": "We're so glad you love it! ❤️" }
+    ],
+    "taggedProductId": "wom001"
+  },
+  {
+    "postId": "post-2",
+    "user": {
+      "name": "Monrovia Fashion House",
+      "avatar": "https://via.placeholder.com/150"
+    },
+    "mediaUrl": "https://videos.pexels.com/video-files/854191/854191-hd_1280_720_30fps.mp4",
+    "mediaType": "video",
+    "caption": "Behind the scenes! A sneak peek at how we craft our hand-beaded clutches. What do you all think?",
+    "likes": 340,
+    "comments": [],
+    "taggedProductId": "wom004"
+  }
+]

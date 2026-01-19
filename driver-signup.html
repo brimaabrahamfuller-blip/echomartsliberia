@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Become a Driver | EchoMartsLiberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body id="page-driver-signup">
+
+  <header>
+    <nav class="navbar">
+      <a href="../../index.html" class="logo"><img src="../../assets/imgAssets/Echomartlogo.jpg" alt="EchoMartsLiberia Logo" style="height: 40px;"></a>
+      <a href="driver-login.html" class="accent">Driver Login</a>
+    </nav>
+  </header>
+
+  <main class="container section-padding" style="display: flex; justify-content: center; align-items: center; min-height: 80vh;">
+    <div class="signup-box">
+      <h1 style="text-align: center; margin-bottom: 0.5rem;">Become a Delivery Partner</h1>
+      <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">Earn money by delivering products to our customers.</p>
+      
+      <form id="driver-signup-form">
+        <label for="contact-name">Your Full Name</label>
+        <input type="text" id="contact-name" name="contact-name" required placeholder="e.g., John Doe">
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required placeholder="077 / 088 / 055...">
+
+        <label for="password">Create Password</label>
+        <input type="password" id="password" name="password" required placeholder="Create a strong password">
+
+        <label for="vehicle-type">Vehicle Type</label>
+        <select id="vehicle-type" name="vehicle-type" required>
+            <option value="motorcycle" selected>Motorcycle / Bike</option>
+        </select>
+
+        <label for="license-number">Driver's License Number</label>
+        <input type="text" id="license-number" name="license-number" required>
+
+        <div style="display: flex; align-items: center; gap: 0.5rem; margin: 1rem 0;">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms" style="margin: 0;">I agree to the <a href="driver-terms.html" class="accent">Driver Terms</a></label>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width: 100%;">Apply to Drive</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Logic moved to module for security and organization -->
+  <script type="module" src="assets/js/driver-signup.js"></script>
+</body>
+</html>

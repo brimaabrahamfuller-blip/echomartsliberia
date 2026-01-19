@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Collaboration Hub | Seller Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-seller-collaboration">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <svg viewBox="0 0 100 100" width="36"><circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30,50 Q50,30 70,50 Q50,70 30,50" fill="currentColor"/></svg>
+          <span>Mìɔùn<span class="accent">níìn</span></span>
+        </a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="seller-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="seller-products.html"><i class="fas fa-box-open"></i> Products</a></li>
+          <li><a href="seller-orders.html"><i class="fas fa-receipt"></i> Orders</a></li>
+          <li><a href="seller-promotions.html"><i class="fas fa-tags"></i> Promotions</a></li>
+          <li><a href="seller-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+          <li><a href="seller-advertising.html"><i class="fas fa-bullhorn"></i> Advertising</a></li>
+          <li><a href="seller-financing.html"><i class="fas fa-hand-holding-usd"></i> Financing</a></li>
+          <li class="active"><a href="seller-collaboration.html"><i class="fas fa-handshake"></i> Collaborate</a></li>
+          <li><a href="seller-messaging.html"><i class="fas fa-comments"></i> Messages</a></li>
+          <li><a href="seller-ai-cs.html"><i class="fas fa-headset"></i> AI Customer Service</a></li>
+          <li><a href="seller-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="seller-logout.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Collaboration Hub</h1>
+        <div class="header-actions">
+          <button id="create-post-btn" class="btn-primary"><i class="fas fa-plus"></i> Create New Post</button>
+        </div>
+      </header>
+
+      <section id="collaboration-posts-container">
+        <!-- Posts will be rendered here by JS -->
+        <p>Loading collaboration posts...</p>
+      </section>
+    </main>
+  </div>
+
+  <!-- Create Post Modal -->
+  <div id="collaboration-modal" class="modal-container">
+    <div class="modal-content">
+      <button class="modal-close-btn">&times;</button>
+      <h2>Create New Collaboration Post</h2>
+      <form id="collaboration-form">
+        <div class="form-group">
+          <label for="post-title">Post Title</label>
+          <input type="text" id="post-title" placeholder="e.g., Seeking leather supplier for new bag line" required>
+        </div>
+        <div class="form-group">
+          <label for="post-body">Details</label>
+          <textarea id="post-body" rows="5" placeholder="Describe what you're looking for or what you offer..." required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn-secondary modal-cancel-btn">Cancel</button>
+          <button type="submit" class="btn-primary">Submit Post</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/seller-collaboration.js"></script>
+</body>
+</html>

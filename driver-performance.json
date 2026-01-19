@@ -1,0 +1,18 @@
+{
+  "rating": "4.9 ★",
+  "onTimeRate": "98%",
+  "acceptanceRate": "92%",
+  "jobsToday": 8,
+  "achievements": [
+    {
+      "name": "5-Star Driver",
+      "description": "Maintain a 4.9+ star rating for 30 consecutive days.",
+      "imageUrl": "https://placehold.co/128x128/ffd700/000000?text=5★"
+    },
+    {
+      "name": "On-Time Champion",
+      "description": "Complete 50 deliveries in a row on time.",
+      "imageUrl": "https://placehold.co/128x128/28a745/FFFFFF?text=OT"
+    }
+  ]
+}

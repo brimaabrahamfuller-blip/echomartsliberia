@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logging Out... | EchoMartsLiberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+    .logout-container h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .logout-container p {
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logout-container">
+    <h1>Logging you out...</h1>
+    <p id="logout-message">Please wait while we securely sign you out.</p>
+  </div>
+
+  <script type="module" src="assets/js/logout.js"></script>
+
+</body>
+</html>

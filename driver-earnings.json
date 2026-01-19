@@ -1,0 +1,10 @@
+{
+  "today": 3500,
+  "thisWeek": 18200,
+  "thisMonth": 75600,
+  "allTime": 250000,
+  "payouts": [
+    { "date": "2024-10-25", "amount": 15000, "status": "Paid" },
+    { "date": "2024-10-18", "amount": 12500, "status": "Paid" }
+  ]
+}

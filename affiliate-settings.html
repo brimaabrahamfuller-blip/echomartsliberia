@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Settings | Affiliate Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-affiliate-settings">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo"><span>Mìɔùn<span class="accent">níìn</span></span></a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="affiliate-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="affiliate-links.html"><i class="fas fa-link"></i> My Links</a></li>
+          <li><a href="affiliate-payouts.html"><i class="fas fa-wallet"></i> Payouts</a></li>
+          <li class="active"><a href="affiliate-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="affiliate-login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Settings</h1>
+      </header>
+
+      <section class="content-card">
+        <form id="settings-form">
+          <!-- Payout Method Section -->
+          <div class="settings-section">
+            <h2>Payout Method</h2>
+            <p class="text-secondary" style="margin-bottom: 1.5rem;">Select how you want to receive your commissions.</p>
+            <div class="form-group">
+              <label for="payout-method">Method</label>
+              <select id="payout-method">
+                <option value="mtn">MTN Mobile Money</option>
+                <option value="orange">Orange Money</option>
+                <option value="bank">Bank Transfer</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="payout-details">Account Details</label>
+              <input type="text" id="payout-details" placeholder="e.g., 0886123456 or Bank Account Number">
+            </div>
+          </div>
+
+          <!-- Profile Information Section -->
+          <div class="settings-section">
+            <h2>Profile Information</h2>
+            <div class="form-group">
+              <label for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" value="Kimmie Weeks">
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" value="kimmie.w@example.com" disabled>
+            </div>
+          </div>
+
+          <!-- Change Password Section -->
+          <div class="settings-section">
+            <h2>Change Password</h2>
+            <div class="form-group">
+              <label for="new-password">New Password</label>
+              <input type="password" id="new-password" placeholder="Leave blank to keep current password">
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Save Changes</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <footer class="dashboard-footer">
+    <p>© 2024 Mìɔùn níìn Affiliate Program. All Rights Reserved.</p>
+    <nav>
+      <a href="#">Account Security</a>
+      <a href="#">Support</a>
+    </nav>
+  </footer>
+
+</body>
+</html>

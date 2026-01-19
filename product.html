@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details | EchoMartsLiberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/catalog.css">
+  <!-- AR/3D Model Viewer Library -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <link rel="stylesheet" href="assets/css/ai-assistant.css">
+</head>
+<body id="page-product"> 
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo"><img src="assets/imgAssets/Echomartlogo.jpg" alt="EchoMartsLiberia Logo"></a>
+      <div class="header-search">
+        <input type="search" placeholder="Search products, brands, and styles...">
+        <button class="search-icon-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+      </div>
+      <div class="header-actions">
+        <a href="shop/cart.html" class="nav-icon-btn">Cart (<span class="cart-count">0</span>)</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section-padding">
+    <div class="product-details-grid">
+      <!-- Left Column: Images -->
+      <div class="product-gallery">
+        <div id="main-image" class="product-main-image">
+          <img src="https://via.placeholder.com/600x600.png?text=Loading..." alt="Main product view" id="main-img-el">
+        </div>
+        <div id="thumbs" class="product-thumbnails"></div>
+        <button id="view-in-ar" class="btn-secondary" style="width: 100%; margin-top: 1rem; display: none;">
+          <i class="fas fa-cube"></i> View in AR
+        </button>
+      </div>
+
+      <!-- Right Column: Details -->
+      <div class="product-info-col">
+        <h1 id="product-title">Loading Product...</h1>
+        <div class="product-meta">
+          <span>Sold by <strong id="seller-name">...</strong></span>
+          <div id="seller-badges"></div>
+        </div>
+        <div id="rating"></div>
+        <div id="price" class="product-price-large"></div>
+
+        <div class="product-actions-bar" style="margin-top: 2rem;">
+          <button id="add-to-cart" class="btn-primary" data-product-id="">Add to Cart</button>
+          <button id="virtual-fitting-btn" class="btn-secondary"><i class="fas fa-tshirt"></i> Virtual Try-On</button>
+          <button id="product-page-add-to-wishlist" class="btn-secondary" aria-label="Add to Wishlist"><i class="far fa-heart"></i></button>
+        </div>
+
+        <div id="stock" style="margin-top: 1rem; color: var(--success);">In Stock</div>
+
+        <div class="accordion-item" style="margin-top: 2rem;">
+          <h3>Description</h3>
+          <div id="description" class="text-secondary"></div>
+        </div>
+
+        <div class="accordion-item">
+          <h3>Features</h3>
+          <ul id="features-list" style="padding-left: 1.5rem;"></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reviews Section -->
+    <section class="section-padding">
+      <h2>Reviews</h2>
+      <div id="product-reviews-list"></div>
+    </section>
+
+    <!-- Social Proof -->
+    <section id="social-proof-widget" style="display: none;"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop/category.html?category=men">Men</a></li>
+          <li><a href="shop/category.html?category=women">Women</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Our Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="partners/seller/signup.html">Sell on EchoMarts</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="help-center.html">Help & FAQ</a></li>
+          <li><a href="user/returns.html">Returns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 EchoMartsLiberia. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="assets/js/main.js" type="module"></script>
+</body>
+</html>76y

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fulfillment | Seller Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-seller-fulfillment">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo"><span>Mìɔùn<span class="accent">níìn</span></span></a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="seller-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="seller-products.html"><i class="fas fa-box-open"></i> Products</a></li>
+          <li><a href="seller-orders.html"><i class="fas fa-receipt"></i> Orders</a></li>
+          <li><a href="seller-promotions.html"><i class="fas fa-tags"></i> Promotions</a></li>
+          <li><a href="seller-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+          <li><a href="seller-advertising.html"><i class="fas fa-bullhorn"></i> Advertising</a></li>
+          <li><a href="seller-financing.html"><i class="fas fa-hand-holding-usd"></i> Financing</a></li>
+          <li><a href="seller-collaboration.html"><i class="fas fa-handshake"></i> Collaborate</a></li>
+          <li class="active"><a href="seller-fulfillment.html"><i class="fas fa-warehouse"></i> Fulfillment</a></li>
+          <li><a href="seller-messaging.html"><i class="fas fa-comments"></i> Messages</a></li>
+          <li><a href="seller-ai-cs.html"><i class="fas fa-headset"></i> AI Customer Service</a></li>
+          <li><a href="seller-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Fulfilled by Mìɔùn níìn</h1>
+        <div class="header-actions">
+          <button class="btn-primary"><i class="fas fa-box"></i> Send Inventory</button>
+        </div>
+      </header>
+
+      <section class="content-card">
+        <h2>My Inventory at Mìɔùn níìn Hub</h2>
+        <p class="text-secondary" style="margin-bottom: 1.5rem;">Items you store with us for faster delivery to customers.</p>
+        <table class="data-table">
+          <thead><tr><th>Product</th><th>SKU</th><th>Available</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Ankara Maxi Dress</td>
+              <td>MFH-AMD-01</td>
+              <td>12</td>
+              <td><span class="status-badge status-live">In Stock</span></td>
+            </tr>
+            <tr>
+              <td>Corporate Blazer</td>
+              <td>MFH-CB-03</td>
+              <td>3</td>
+              <td><span class="status-badge status-pending">Low Stock</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>

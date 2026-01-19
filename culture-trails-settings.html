@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Settings | Culture Trails</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-culture-trails-settings">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo"><span>Mìɔùn<span class="accent">níìn</span></span></a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="culture-trails.html"><i class="fas fa-map-signs"></i> Culture Trails</a></li>
+          <li><a href="culture-trails-badges.html"><i class="fas fa-trophy"></i> My Badges</a></li>
+          <li><a href="culture-trails-leaderboard.html"><i class="fas fa-users"></i> Leaderboard</a></li>
+          <li class="active"><a href="culture-trails-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Culture Trails Settings</h1>
+      </header>
+
+      <section class="content-card">
+        <form id="settings-form">
+          <div class="settings-section">
+            <h2>Notifications</h2>
+            <div class="toggle-group">
+              <label for="enable-new-trails">Notify me about new Culture Trails</label>
+              <div class="toggle-switch">
+                <input type="checkbox" id="enable-new-trails" checked>
+                <label for="enable-new-trails"></label>
+              </div>
+            </div>
+          </div>
+          <div class="settings-section">
+            <h2>Privacy</h2>
+            <div class="toggle-group">
+              <label for="show-on-leaderboard">Show my profile on the public leaderboard</label>
+              <div class="toggle-switch">
+                <input type="checkbox" id="show-on-leaderboard" checked>
+                <label for="show-on-leaderboard"></label>
+              </div>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <footer class="dashboard-footer">
+    <p>© 2024 Mìɔùn níìn Culture Trails. All Rights Reserved.</p>
+    <nav>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Support</a>
+    </nav>
+  </footer>
+
+</body>
+</html>

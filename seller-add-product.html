@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add Product | Seller Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-seller-add-product">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="../../index.html" class="logo">
+          <img src="../../assets/imgAssets/Echomartlogo.jpg" alt="Echomart company logo">
+        </a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="seller-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li class="active"><a href="seller-products.html"><i class="fas fa-box-open"></i> Products</a></li>
+          <li><a href="seller-orders.html"><i class="fas fa-receipt"></i> Orders</a></li>
+          <li><a href="seller-promotions.html"><i class="fas fa-tags"></i> Promotions</a></li>
+          <li><a href="seller-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+          <li><a href="seller-advertising.html"><i class="fas fa-bullhorn"></i> Advertising</a></li>
+          <li><a href="seller-financing.html"><i class="fas fa-hand-holding-usd"></i> Financing</a></li>
+          <li><a href="seller-collaboration.html"><i class="fas fa-handshake"></i> Collaborate</a></li>
+          <li><a href="seller-messaging.html"><i class="fas fa-comments"></i> Messages</a></li>
+          <li><a href="seller-ai-cs.html"><i class="fas fa-headset"></i> AI Customer Service</a></li>
+          <li><a href="seller-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <button id="logout-btn" class="btn-logout"><i class="fas fa-sign-out-alt" aria-hidden="true"></i> Logout</button>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Add New Product</h1>
+        <div class="header-actions">
+          <a href="seller-dashboard.html" class="btn-secondary"><i class="fas fa-times"></i> Cancel</a>
+        </div>
+      </header>
+
+      <section class="content-card">
+        <form id="add-product-form">
+          <div class="form-grid">
+            <div class="form-column">
+              <div class="form-group">
+                <label for="product-title">Product Title</label>
+                <input type="text" id="product-title" placeholder="e.g., Hand-woven Country Cloth Gown" required>
+              </div>
+
+              <div class="form-group">
+                <div class="form-label-group">
+                  <label for="product-description">Description</label>
+                  <button type="button" id="generate-desc-btn" class="btn-ai-generate"><i class="fas fa-magic"></i> Generate with AI</button>
+                </div>
+                <textarea id="product-description" rows="6" placeholder="Describe your product in detail... or let AI do it for you."></textarea>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="product-price">Price (LRD)</label>
+                  <input type="number" id="product-price" placeholder="e.g., 4500" required>
+                </div>
+                <div class="form-group">
+                    <div class="form-label-group">
+                        <label for="product-inventory">AI Price Suggestion</label>
+                        <button type="button" class="btn-ai-generate" style="font-size: 0.7rem;">Analyze</button>
+                    </div>
+                    <input type="text" id="ai-price-suggestion" placeholder="Market Average: LRD 4,000 - 5,500" disabled>
+                </div>
+                <div class="form-group">
+                  <label for="product-inventory">Inventory</label>
+                  <input type="number" id="product-inventory" placeholder="e.g., 25" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="product-category">Category</label>
+                <select id="product-category" required>
+                  <option value="" disabled selected>Select a category...</option>
+                  <option value="men">Men's Fashion</option>
+                  <option value="women">Women's Fashion</option>
+                  <option value="kids">Kids & Toys</option>
+                  <option value="shoes">Shoes</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-column">
+              <div class="form-group">
+                <label>Product Images</label>
+                <div class="image-uploader">
+                  <div class="drop-zone">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <p>Drag & drop photos here, or <strong>click to browse</strong></p>
+                    <span>(Up to 5 images)</span>
+                  </div>
+                  <div class="image-preview-grid" id="image-preview-grid">
+                    <!-- Image previews will be added here by JS -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bulk Upload Section -->
+          <section class="content-card" style="margin-top: 2rem; grid-column: 1 / -1;">
+              <h2><i class="fas fa-file-upload"></i> Bulk Upload with AI</h2>
+              <p class="text-secondary">Upload up to 50 photos at once. Our AI will automatically generate titles, descriptions, and tags for each.</p>
+              <div class="image-uploader" style="margin-top: 1rem;">
+                  <div class="drop-zone" id="bulk-drop-zone">
+                      <i class="fas fa-images"></i>
+                      <p>Drag & drop your product photos here</p>
+                  </div>
+                  <div id="bulk-progress" style="display: none; margin-top: 1rem;">
+                      <p>Processing <span id="bulk-current-count">0</span> of <span id="bulk-total-count">0</span>...</p>
+                      <progress id="bulk-progress-bar" value="0" max="100" style="width: 100%;"></progress>
+                  </div>
+              </div>
+          </section>
+
+          <div class="form-actions">
+            <button type="button" class="btn-secondary">Save as Draft</button>
+            <button type="submit" class="btn-primary">Submit for Review</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

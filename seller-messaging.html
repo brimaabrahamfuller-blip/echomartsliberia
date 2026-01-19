@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Messages | Seller Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-seller-messaging">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <svg viewBox="0 0 100 100" width="36"><circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30,50 Q50,30 70,50 Q50,70 30,50" fill="currentColor"/></svg>
+          <span>Mìɔùn<span class="accent">níìn</span></span>
+        </a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="seller-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="seller-products.html"><i class="fas fa-box-open"></i> Products</a></li>
+          <li><a href="seller-orders.html"><i class="fas fa-receipt"></i> Orders</a></li>
+          <li><a href="seller-promotions.html"><i class="fas fa-tags"></i> Promotions</a></li>
+          <li><a href="seller-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+          <li><a href="seller-advertising.html"><i class="fas fa-bullhorn"></i> Advertising</a></li>
+          <li><a href="seller-financing.html"><i class="fas fa-hand-holding-usd"></i> Financing</a></li>
+          <li><a href="seller-collaboration.html"><i class="fas fa-handshake"></i> Collaborate</a></li>
+          <li class="active"><a href="seller-messaging.html"><i class="fas fa-comments"></i> Messages</a></li>
+          <li><a href="seller-ai-cs.html"><i class="fas fa-headset"></i> AI Customer Service</a></li>
+          <li><a href="seller-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="seller-logout.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content" style="padding: 0;">
+      <div class="messaging-layout">
+        <!-- Conversations List -->
+        <aside class="conversations-list">
+          <div class="messaging-header">
+            <h2>Inbox</h2>
+          </div>
+          <div class="conversation-item active">
+            <div class="convo-info">
+              <div class="convo-name">Fatu Jalloh</div>
+              <div class="convo-preview">Okay, thank you for the update!</div>
+            </div>
+            <div class="convo-meta">
+              <div class="convo-time">10:32 AM</div>
+              <span class="unread-dot"></span>
+            </div>
+          </div>
+          <div class="conversation-item">
+            <div class="convo-info">
+              <div class="convo-name">Samuel K. Doe</div>
+              <div class="convo-preview">Is this available in blue?</div>
+            </div>
+            <div class="convo-meta">
+              <div class="convo-time">Yesterday</div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Active Chat Window -->
+        <section class="chat-window">
+          <div class="messaging-header">
+            <h3>Fatu Jalloh</h3>
+            <p class="text-secondary">Regarding Order #ORD-8A4D</p>
+          </div>
+          <div class="chat-messages">
+            <div class="chat-message customer">
+              <div class="message-bubble">Hi, I was wondering about the status of my order?</div>
+            </div>
+            <div class="chat-message seller">
+              <div class="message-bubble">Hello Fatu! Your order has been shipped and is currently with our delivery partner. You can track it live here: [link]</div>
+            </div>
+            <div class="chat-message customer">
+              <div class="message-bubble">Okay, thank you for the update!</div>
+            </div>
+          </div>
+          <div class="chat-input-area">
+            <input type="text" placeholder="Type your message...">
+            <button class="btn-primary"><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>

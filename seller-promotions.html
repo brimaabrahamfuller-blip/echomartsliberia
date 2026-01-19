@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Promotions | Seller Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-seller-promotions">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <svg viewBox="0 0 100 100" width="36"><circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30,50 Q50,30 70,50 Q50,70 30,50" fill="currentColor"/></svg>
+          <span>Mìɔùn<span class="accent">níìn</span></span>
+        </a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="seller-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="seller-products.html"><i class="fas fa-box-open"></i> Products</a></li>
+          <li><a href="seller-orders.html"><i class="fas fa-receipt"></i> Orders</a></li>
+          <li class="active"><a href="seller-promotions.html"><i class="fas fa-tags"></i> Promotions</a></li>
+          <li><a href="seller-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+          <li><a href="seller-advertising.html"><i class="fas fa-bullhorn"></i> Advertising</a></li>
+          <li><a href="seller-financing.html"><i class="fas fa-hand-holding-usd"></i> Financing</a></li>
+          <li><a href="seller-collaboration.html"><i class="fas fa-handshake"></i> Collaborate</a></li>
+          <li><a href="seller-messaging.html"><i class="fas fa-comments"></i> Messages</a></li>
+          <li><a href="seller-ai-cs.html"><i class="fas fa-headset"></i> AI Customer Service</a></li>
+          <li><a href="seller-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="seller-logout.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Promotions</h1>
+        <div class="header-actions">
+          <button id="create-promo-btn" class="btn-primary"><i class="fas fa-plus"></i> Create New Promotion</button>
+        </div>
+      </header>
+
+      <section class="content-card">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Campaign Name</th>
+              <th>Type</th>
+              <th>Discount</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Weekend Flash Sale</td>
+              <td>Percentage Off</td>
+              <td>20%</td>
+              <td><span class="status-badge status-live">Active</span></td>
+              <td class="actions-cell"><a href="#" class="action-link">Edit</a> <a href="#" class="action-link text-danger">End</a></td>
+            </tr>
+            <tr>
+              <td>Holiday Special</td>
+              <td>Free Shipping</td>
+              <td>-</td>
+              <td><span class="status-badge status-pending">Scheduled</span></td>
+              <td class="actions-cell"><a href="#" class="action-link">Edit</a> <a href="#" class="action-link text-danger">Cancel</a></td>
+            </tr>
+             <tr>
+              <td>End of Season Clearance</td>
+              <td>Fixed Amount Off</td>
+              <td>LRD 500</td>
+              <td><span class="status-badge status-cancelled">Ended</span></td>
+              <td class="actions-cell"><a href="#" class="action-link">View</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <!-- Create Promotion Modal -->
+  <div id="promo-modal" class="modal-container">
+    <div class="modal-content">
+      <button class="modal-close-btn">&times;</button>
+      <h2>Create New Promotion</h2>
+      <form id="promo-form">
+        <div class="form-group">
+          <label for="promo-name">Campaign Name</label>
+          <input type="text" id="promo-name" placeholder="e.g., Weekend Flash Sale" required>
+        </div>
+        <div class="form-group">
+          <label for="promo-type">Promotion Type</label>
+          <select id="promo-type" required>
+            <option value="percentage">Percentage Off</option>
+            <option value="fixed">Fixed Amount Off</option>
+            <option value="shipping">Free Shipping</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="promo-value">Discount Value (%) or Amount (LRD)</label>
+          <input type="number" id="promo-value" placeholder="e.g., 20 or 500">
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn-secondary modal-cancel-btn">Cancel</button>
+          <button type="submit" class="btn-primary">Create Promotion</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

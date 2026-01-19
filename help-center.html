@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Help Center | EchoMartsLiberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/ai-assistant.css"/>
+  <style>
+    .help-header { text-align: center; padding: 3rem 1rem; }
+    .help-header h1 { font-size: 2.5rem; }
+    .help-search { max-width: 600px; margin: 1rem auto 3rem; position: relative; }
+    .help-search input { width: 100%; padding: 1rem 1.5rem; border-radius: 50px; border: 1px solid var(--border-color); background-color: var(--surface); font-size: 1.1rem; }
+    .accordion-item { background-color: var(--surface); border-radius: var(--radius-md); margin-bottom: 1rem; }
+    .accordion-header { padding: 1.5rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .accordion-header i { transition: transform 0.3s ease; }
+    .accordion-item.active .accordion-header i { transform: rotate(180deg); }
+    .accordion-body { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+    .accordion-body-content { padding: 0 1.5rem 1.5rem; border-top: 1px solid var(--border-color); color: var(--text-secondary); }
+    .contact-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo"><img src="assets/imgAssets/Echomartlogo.jpg" alt="EchoMartsLiberia Logo"></a>
+      <a href="index.html" class="accent">Back to Shop</a>
+    </nav>
+  </header>
+
+  <main class="container section-padding">
+    <div class="help-header">
+      <h1>How can we help you?</h1>
+      <div class="help-search">
+        <input type="search" placeholder="Search for answers...">
+      </div>
+    </div>
+
+    <h2>Popular Topics</h2>
+    <div id="faq-accordion" style="margin-top: 1.5rem;">
+      <div class="accordion-item">
+        <div class="accordion-header"><span>Shipping & Delivery</span><i class="fas fa-chevron-down"></i></div>
+        <div class="accordion-body"><div class="accordion-body-content"><p>We offer standard delivery within 2-3 business days and express drone delivery within 24 hours in select areas of Monrovia. You can track your order in real-time from the "Track" tab in our AI Assistant.</p></div></div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header"><span>Returns & Exchanges</span><i class="fas fa-chevron-down"></i></div>
+        <div class="accordion-body"><div class="accordion-body-content"><p>You can initiate a return within 14 days of delivery. The item must be in its original condition. To start a return, please use the "Help" tab in our AI Assistant or visit our returns page.</p></div></div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header"><span>Sizing Guide</span><i class="fas fa-chevron-down"></i></div>
+        <div class="accordion-body"><div class="accordion-body-content"><p>Our sizing is based on standard Liberian measurements. For detailed charts, please open the AI Assistant and navigate to the "Help" tab where you can find a comprehensive size guide.</p></div></div>
+      </div>
+    </div>
+
+    <div class="contact-options">
+      <div class="content-card">
+        <h3><i class="fas fa-comments"></i> AI Chat</h3>
+        <p class="text-secondary">Get instant answers from our AI Shopping Assistant.</p>
+        <button id="start-chat-btn" class="btn-primary" style="margin-top: 1rem;">Start Chat</button>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-phone-alt"></i> AI Voice Call</h3>
+        <p class="text-secondary">Speak directly with our advanced AI voice agent for hands-free help.</p>
+        <button id="start-voice-call-btn" class="btn-secondary" style="margin-top: 1rem;">Start Voice Call</button>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-envelope"></i> Email Support</h3>
+        <p class="text-secondary">For less urgent issues, send us an email and we'll reply within 24 hours.</p>
+        <a href="mailto:support@miouniin.com" class="btn-secondary" style="margin-top: 1rem; display: block; text-align: center;">Email Us</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/ai-assistant.js"></script>
+  <script type="module" src="assets/js/help-center.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Content Security Policy -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self'; 
+    script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; 
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; 
+    font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+    img-src 'self' https: data:;
+    connect-src 'self' http://localhost:3000;">
+
+  <title>Checkout | Echomart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/ai-assistant.css"/>
+</head>
+<body id="page-checkout">
+  <header>
+    <nav class="navbar">
+      <a href="../index.html" class="logo"><img src="../assets/imgAssets/Echomartlogo.jpg" alt="Echomart company logo" style="height: 40px;"></a>
+      <div class="header-actions">
+        <a href="index.html" class="nav-icon-btn"><i class="fas fa-arrow-left"></i> Back to Shop</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section-padding-lg">
+    <div class="checkout-grid">
+      <div class="checkout-form">
+        <section class="checkout-section">
+          <h2>Contact Information</h2>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+            <div class="error-message"></div>
+          </div>
+        </section>
+
+        <section class="checkout-section">
+          <h2>Shipping Address</h2>
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Fatu Jalloh">
+            <div class="error-message"></div>
+          </div>
+          <div class="form-group">
+            <label for="address">Address</label>
+            <input type="text" id="address" name="address" placeholder="Street, Community">
+            <div class="error-message"></div>
+          </div>
+          <div class="form-group">
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" placeholder="Monrovia">
+            <div class="error-message"></div>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+231 77 712 3456">
+            <div class="error-message"></div>
+          </div>
+        </section>
+
+        <section class="checkout-section">
+          <h2>Payment</h2>
+          <p class="text-secondary">All transactions are secure and encrypted. Payment is made upon delivery.</p>
+          <div class="payment-method selected">
+            <input type="radio" id="cod" name="payment" value="cod" checked>
+            <label for="cod">Pay on Delivery (Cash or Mobile Money)</label>
+          </div>
+          
+          <!-- Phase 29: Echomart Foundation -->
+          <div class="form-group" style="margin-top: 1rem; background: var(--surface-alt); padding: 1rem; border-radius: var(--radius-md);">
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <input type="checkbox" id="round-up-charity" style="width: auto;">
+                <label for="round-up-charity" style="margin: 0; font-weight: 600;">Round up for Charity?</label>
+            </div>
+            <p class="text-secondary" style="font-size: 0.85rem; margin-top: 0.5rem;">Donate the spare change to the Echomart Foundation to fund local tailoring schools.</p>
+          </div>
+        </section>
+      </div>
+
+      <div class="order-summary">
+        <h2>Order Summary</h2>
+        <div id="checkout-items-container">
+          <!-- Items will be rendered here -->
+        </div>
+        <div class="summary-calculations">
+          <div class="calc-row">
+            <span>Subtotal</span>
+            <span id="checkout-subtotal">LRD 0</span>
+          </div>
+          <div class="calc-row">
+            <span>Shipping</span>
+            <span id="checkout-shipping">LRD 500</span>
+          </div>
+          <div class="calc-row total-row">
+            <span>Total</span>
+            <strong id="checkout-total">LRD 500</strong>
+          </div>
+        </div>
+        <button id="place-order-btn" class="btn-primary btn-checkout">Place Order</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© 2024 Echomart. All Rights Reserved.</p>
+      <p>Designed & Managed by <a href="https://brillixtechhub.com" class="accent">BrillixTechHub</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/ai-assistant.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

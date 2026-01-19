@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Content Security Policy -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self'; 
+    script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; 
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; 
+    font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+    img-src 'self' https: data:;
+    connect-src 'self' http://localhost:3000;">
+
+  <title>Shop | Echomart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.0.8/purify.min.js"></script>
+</head>
+<body id="page-shop">
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo"><img src="imgAssets/Echomartlogo.jpg" alt="Echomart company logo" style="height: 40px;"></a>
+      <div class="header-actions">
+        <a href="index.html" class="btn-secondary"><i class="fas fa-arrow-left"></i> Back to Main Shop</a>
+        <a href="cart.html" class="nav-icon-btn">Cart (<span class="cart-count">0</span>)</a>
+        <div class="header-settings">
+          <button class="theme-toggle" aria-label="Toggle color theme">
+            <i class="fas fa-sun"></i><i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section-padding-lg">
+    <div class="shop-header" style="text-align: center; margin-bottom: 3rem;">
+      <h1 id="shop-name" class="page-title">Loading Shop...</h1>
+      <!-- Future: Add seller logo, description, etc. here -->
+    </div>
+    <div class="product-grid" id="shop-products-grid">
+      <!-- Seller's products will be rendered here -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© 2024 Echomart. All Rights Reserved. | <a href="admin/login.html" class="accent">Admin</a></p>
+      <p>Designed & Managed by <a href="https://brillixtechhub.com" class="accent">BrillixTechHub</a></p>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div id="quick-view-modal" class="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close quick view">&times;</button>
+      <div id="quick-view-content"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

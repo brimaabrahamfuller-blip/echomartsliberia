@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Payouts | Affiliate Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-affiliate-payouts">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo"><span>Mìɔùn<span class="accent">níìn</span></span></a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="affiliate-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="affiliate-links.html"><i class="fas fa-link"></i> My Links</a></li>
+          <li class="active"><a href="affiliate-payouts.html"><i class="fas fa-wallet"></i> Payouts</a></li>
+          <li><a href="affiliate-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="affiliate-login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Payouts</h1>
+      </header>
+
+      <div class="form-grid">
+        <section class="content-card">
+            <h2>Request Payout</h2>
+            <p class="text-secondary">Your current payable balance is <strong>LRD 12,500</strong>.</p>
+            <button class="btn-primary" style="margin-top: 1.5rem;">Request Withdrawal</button>
+        </section>
+
+        <section class="content-card">
+            <h2>Payout History</h2>
+            <table class="data-table">
+                <thead><tr><th>Date</th><th>Amount</th><th>Status</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <td>2024-10-15</td>
+                        <td>LRD 25,000</td>
+                        <td><span class="status-badge status-delivered">Paid</span></td>
+                    </tr>
+                     <tr>
+                        <td>2024-09-15</td>
+                        <td>LRD 18,000</td>
+                        <td><span class="status-badge status-delivered">Paid</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <footer class="dashboard-footer">
+    <p>© 2024 Mìɔùn níìn Affiliate Program. All Rights Reserved.</p>
+    <nav>
+      <a href="#">Payout Policy</a>
+      <a href="#">Support</a>
+    </nav>
+  </footer>
+
+</body>
+</html>

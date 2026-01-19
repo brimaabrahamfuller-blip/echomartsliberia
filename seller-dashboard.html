@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Seller Dashboard | EchomartLiberia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="../style.css"/>
+    <link rel="stylesheet" href="../assets/css/dashboard.css"/>
+</head>
+<body id="page-seller-dashboard">
+
+    <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-header">
+                <a href="../../index.html" class="logo" aria-label="Echomart Home">
+                    <img src="../../assets/imgAssets/Echomartlogo.jpg" alt="Echomart company logo">
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="seller-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="seller-products.html"><i class="fas fa-box-open"></i> Products</a></li>
+                    <li><a href="seller-orders.html"><i class="fas fa-receipt"></i> Orders</a></li>
+                    <li><a href="seller-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+                    <li><a href="seller-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="logout-btn" class="btn-logout"><i class="fas fa-sign-out-alt" aria-hidden="true"></i> Logout</button>
+            </div>
+        </aside>
+
+        <main class="dashboard-content">
+            <header class="dashboard-header">
+                <h1 id="welcome-message">Loading Dashboard...</h1>
+                <div class="header-actions">
+                    <a href="seller-add-product.html" class="btn-primary"><i class="fas fa-plus"></i> Add New Product</a>
+                </div>
+            </header>
+
+            <section class="dashboard-overview" id="kpi-overview">
+                <!-- KPIs will be rendered here by JS -->
+                <div class="stat-card">
+                    <div class="stat-icon" style="color: var(--primary);"><i class="fas fa-spinner fa-spin"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-title">Total Revenue</span>
+                        <span class="stat-value">Loading...</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="color: var(--secondary);"><i class="fas fa-spinner fa-spin"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-title">Total Orders</span>
+                        <span class="stat-value">Loading...</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="color: var(--accent);"><i class="fas fa-spinner fa-spin"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-title">Units Sold</span>
+                        <span class="stat-value">Loading...</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="dashboard-grid">
+                <!-- Payouts Widget -->
+                <section class="content-card">
+                    <h2><i class="fas fa-money-bill-wave"></i> My Payouts</h2>
+                    <div id="payout-summary">
+                        <div class="payout-item">
+                            <span>Pending Balance</span>
+                            <strong id="pending-balance">Loading...</strong>
+                        </div>
+                        <div class="payout-item available">
+                            <span>Available for Withdrawal</span>
+                            <strong id="available-balance">30</strong>
+                        </div>
+                    </div>
+                    <button id="withdraw-btn" class="btn-primary" style="width: 100%; margin-top: 1rem;" disabled>Withdraw via Mobile Money</button>
+                </section>
+
+                <!-- AI Stock Prediction Widget -->
+                <section class="content-card" style="border-left: 4px solid var(--accent);">
+                    <h2><i class="fas fa-brain"></i> AI Stock Predictor</h2>
+                    <p class="text-secondary">Predicting stock-outs before they happen.</p>
+                    <table class="data-table" style="margin-top: 1rem;">
+                        <thead><tr><th>Product</th><th>Days Left</th><th>AI Suggestion</th></tr></thead>
+                        <tbody id="ai-stock-tbody">
+                            <tr><td colspan="3">Analyzing inventory trends...</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="content-card">
+                    <h2><i class="fas fa-receipt"></i> Recent Orders</h2>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Total</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recent-orders-body">
+                            <!-- Recent orders will be rendered here by JS -->
+                        </tbody>
+                    </table>
+                    <a href="seller-orders.html" class="view-all-link">View All Orders &rarr;</a>
+                </section>
+
+                <section class="content-card">
+                    <h2><i class="fas fa-exclamation-triangle" style="color: var(--warning);"></i> Low Stock Alerts</h2>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Stock</th>
+                            </tr>
+                        </thead>
+                        <tbody id="low-stock-body">
+                            <!-- Low stock items will be rendered here by JS -->
+                        </tbody>
+                    </table>
+                    <a href="seller-products.html" class="view-all-link">Manage Inventory &rarr;</a>
+                </section>
+            </div>
+
+            <!-- Phase 16: Predictive Stock Widget -->
+            <section class="content-card" style="margin-top: 2rem;">
+                <h2><i class="fas fa-lightbulb accent"></i> AI Opportunities</h2>
+                <div id="stock-suggestions-container">
+                    <div class="alert alert-info">
+                        <strong>Stock Near You:</strong> High demand for 'Size M Lappa Suits' in Congo Town.
+                        <p class="text-secondary" style="margin-top: 0.5rem;">We suggest moving 10 units to the Congo Town Hub to enable 30-minute delivery and boost sales.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+<!-- Dashboard logic is now self-contained in dashboard.js -->
+<script src="../assets/js/dashboard.js" type="module"></script>
+</body>
+</html>

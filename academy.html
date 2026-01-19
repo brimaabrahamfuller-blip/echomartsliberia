@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Echomart Academy | Seller Education</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+  <style>
+    .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+    .course-card { background: var(--surface); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); }
+    .course-img { width: 100%; height: 180px; object-fit: cover; }
+    .course-content { padding: 1.5rem; }
+    .course-meta { display: flex; justify-content: space-between; color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1rem; }
+    .progress-bar { height: 6px; background: var(--surface-alt); border-radius: 3px; margin: 1rem 0; overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--primary); width: 0%; transition: width 0.5s ease; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="../../index.html" class="logo"><img src="../../assets/imgAssets/Echomartlogo.jpg" alt="Echomart Logo"></a>
+      <a href="seller-dashboard.html" class="accent">Back to Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container section-padding">
+    <div class="dashboard-header">
+      <h1><i class="fas fa-graduation-cap"></i> Echomart Academy</h1>
+      <p class="text-secondary">Complete courses to unlock higher selling limits and badges.</p>
+    </div>
+
+    <div class="course-grid">
+      <!-- Course 1 -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600" class="course-img" alt="Digital Photography">
+        <div class="course-content">
+          <div class="course-meta"><span><i class="far fa-clock"></i> 45 mins</span> <span>Beginner</span></div>
+          <h3>Mastering Product Photography</h3>
+          <p class="text-secondary">Learn how to take stunning photos of your products using just your smartphone.</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 0%"></div></div>
+          <button class="btn-primary start-course-btn" data-course-id="photo-101" style="width: 100%;">Start Course</button>
+        </div>
+      </div>
+
+      <!-- Course 2 -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?w=600" class="course-img" alt="Customer Service">
+        <div class="course-content">
+          <div class="course-meta"><span><i class="far fa-clock"></i> 30 mins</span> <span>Intermediate</span></div>
+          <h3>Global Customer Service Standards</h3>
+          <p class="text-secondary">How to handle international inquiries, returns, and disputes professionally.</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 0%"></div></div>
+          <button class="btn-primary start-course-btn" data-course-id="cs-201" style="width: 100%;">Start Course</button>
+        </div>
+      </div>
+
+      <!-- Course 3 -->
+      <div class="course-card">
+        <img src="https://images.unsplash.com/photo-1566576912902-4b61e3785827?w=600" class="course-img" alt="Packaging">
+        <div class="course-content">
+          <div class="course-meta"><span><i class="far fa-clock"></i> 60 mins</span> <span>Advanced</span></div>
+          <h3>Export-Ready Packaging</h3>
+          <p class="text-secondary">Packaging standards for DHL/FedEx to ensure your items arrive safely.</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 0%"></div></div>
+          <button class="btn-primary start-course-btn" data-course-id="pack-301" style="width: 100%;">Start Course</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="assets/js/academy.js"></script>
+</body>
+</html>

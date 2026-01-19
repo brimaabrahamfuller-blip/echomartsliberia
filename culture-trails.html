@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Culture Trails | Mìɔùn níìn Liberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-culture-trails">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo"><span>Mìɔùn<span class="accent">níìn</span></span></a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li class="active"><a href="culture-trails.html"><i class="fas fa-map-signs"></i> Culture Trails</a></li>
+          <li><a href="culture-trails-badges.html"><i class="fas fa-trophy"></i> My Badges</a></li>
+          <li><a href="culture-trails-leaderboard.html"><i class="fas fa-users"></i> Leaderboard</a></li>
+          <li><a href="culture-trails-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Explore Liberian Culture</h1>
+      </header>
+
+      <section class="content-card">
+        <h2>Active Trails</h2>
+        <div id="trails-grid" class="trails-grid">
+          <!-- Trails will be rendered here by JS -->
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Leaderboard</h2>
+        <table class="data-table">
+          <thead><tr><th>Rank</th><th>User</th><th>Points</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Fatu Jalloh</td><td>1250</td></tr>
+            <tr><td>2</td><td>Kimmie Weeks</td><td>980</td></tr>
+            <tr><td>3</td><td>Leymah Gbowee</td><td>820</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/culture-trails.js"></script>
+</body>
+</html>

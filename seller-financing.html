@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Financing | Seller Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-seller-financing">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <span>Mìɔùn<span class="accent">níìn</span></span>
+        </a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="seller-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="seller-products.html"><i class="fas fa-box-open"></i> Products</a></li>
+          <li><a href="seller-orders.html"><i class="fas fa-receipt"></i> Orders</a></li>
+          <li><a href="seller-promotions.html"><i class="fas fa-tags"></i> Promotions</a></li>
+          <li><a href="seller-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+          <li><a href="seller-advertising.html"><i class="fas fa-bullhorn"></i> Advertising</a></li>
+          <li class="active"><a href="seller-financing.html"><i class="fas fa-hand-holding-usd"></i> Financing</a></li>
+          <li><a href="seller-collaboration.html"><i class="fas fa-handshake"></i> Collaborate</a></li>
+          <li><a href="seller-messaging.html"><i class="fas fa-comments"></i> Messages</a></li>
+          <li><a href="seller-ai-cs.html"><i class="fas fa-headset"></i> AI Customer Service</a></li>
+          <li><a href="seller-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Inventory Financing</h1>
+      </header>
+
+      <div class="form-grid">
+        <section class="content-card">
+          <h2>Apply for a Loan</h2>
+          <p class="text-secondary" style="margin-bottom: 1.5rem;">Based on your sales history, you are pre-qualified for up to <strong>LRD 100,000</strong>.</p>
+          <form id="financing-form">
+            <div class="form-group">
+              <label for="loan-amount">Loan Amount (LRD)</label>
+              <input type="number" id="loan-amount" placeholder="e.g., 50000" required>
+            </div>
+            <div class="form-group">
+              <label for="loan-purpose">Purpose of Loan</label>
+              <textarea id="loan-purpose" rows="3" placeholder="e.g., To purchase bulk country cloth for new collection" required></textarea>
+            </div>
+            <div class="form-actions" style="border: none; padding: 0;">
+              <button type="submit" class="btn-primary">Submit Application</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="content-card">
+          <h2>Loan History</h2>
+          <table class="data-table">
+            <thead><tr><th>Amount</th><th>Status</th><th>Date</th></tr></thead>
+            <tbody>
+              <tr>
+                <td>LRD 50,000</td>
+                <td><span class="status-badge status-live">Approved</span></td>
+                <td>2024-10-28</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart | Echomart</title>
+
+  <!-- Content Security Policy -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' https://cdnjs.cloudflare.com;
+    style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
+    font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+    img-src 'self' https: data:;
+    connect-src 'self' http://localhost:3000;
+    frame-ancestors 'none';">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/ai-assistant.css"/>
+</head>
+<body id="page-cart">
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="../assets/imgAssets/Echomartlogo.jpg" alt="Echomart company logo">
+      </a>
+      <div class="header-search">
+        <input type="search" placeholder="Search products, brands, and styles...">
+        <button class="search-icon-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+      </div>
+      <div class="header-actions">
+        <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist"><i class="fas fa-heart" aria-hidden="true"></i> Wishlist</a>
+        <a href="cart.html" class="nav-icon-btn" aria-label="View your shopping cart" aria-current="page">Cart (<span class="cart-count">0</span>)</a>
+        <div class="header-settings">
+          <button class="theme-toggle" aria-label="Toggle color theme">
+            <i class="fas fa-sun" aria-hidden="true"></i><i class="fas fa-moon" aria-hidden="true"></i>
+          </button>
+          <select id="currency-switcher" class="currency-switcher" aria-label="Select currency">
+            <option value="LRD">LRD</option>
+            <option value="USD">USD</option>
+          </select>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section-padding-lg">
+    <h1 class="page-title">Your Shopping Cart</h1>
+    <div class="cart-container">
+      <div class="cart-items-list">
+        <div class="cart-header">
+          <div class="cart-header-product">Product</div>
+          <div class="cart-header-quantity">Quantity</div>
+          <div class="cart-header-total">Total</div>
+          <div class="cart-header-remove"></div>
+        </div>
+        <div id="cart-items-container">
+          <!-- Cart items will be rendered here by main.js -->
+        </div>
+      </div>
+      <div class="cart-summary">
+        <h2>Order Summary</h2>
+        <div class="summary-total" id="total-billing">Total: LRD 0</div>
+        <a href="checkout.html" class="btn-primary btn-checkout disabled">Proceed to Checkout</a>
+        
+        <!-- Phase 16: Group Cart -->
+        <div style="margin-top: 2rem; text-align: center; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+            <p class="text-secondary">Shopping with friends?</p>
+            <button class="btn-secondary" style="width: 100%;" onclick="alert('Group Cart link copied! Share it with your friends to shop together and split delivery fees.')">
+                <i class="fas fa-users"></i> Start a Group Cart
+            </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <h4>Shop</h4>
+        <ul id="footer-categories">
+          <!-- Dynamic categories will be loaded here -->
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Our Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="seller/seller-signup.html">Sell on Echomart</a></li>
+          <li><a href="affiliate-signup.html">Affiliate Program</a></li>
+          <li><a href="driver-signup.html">Become a Driver</a></li>
+          <li><a href="tracking.html">Track Order</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="help-center.html">Help & FAQ</a></li>
+          <li><a href="wishlist.html">My Wishlist</a></li>
+          <li><a href="returns.html">Returns & Exchanges</a></li>
+          <li><a href="rewards.html">Rewards Program</a></li>
+          <li><a href="subscription.html">Subscription Box</a></li>
+          <li><a href="shipping-info.html">Shipping Information</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Echomart. All Rights Reserved. | <a href="admin/login.html" class="accent">Admin</a></p>
+      <p>Designed & Managed by <a href="https://brillixtechhub.com" class="accent">BrillixTechHub</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/ai-assistant.js" defer></script>
+  <script src="assets/js/main.js" type="module" defer></script>
+</body>
+</html>

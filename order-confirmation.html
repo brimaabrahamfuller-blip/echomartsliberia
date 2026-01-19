@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Order Confirmation | Mìɔùn níìn Liberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/ai-assistant.css">
+</head>
+<body>
+  <main class="container" style="padding:3rem 5%">
+    <h1>Thank you for your order</h1>
+    <p id="order-msg">Your order has been placed successfully.</p>
+    <div id="order-details" style="margin-top:16px;background:var(--surface);padding:16px;border-radius:12px"></div>
+    <div style="margin-top:16px">
+      <a href="tracking.html" class="btn">Track your order</a>
+      <a href="index.html" class="btn btn-secondary">Continue shopping</a>
+    </div>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', ()=> window._miounii.initOrderConfirmationPage());</script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Account | Mìɔùn níìn Liberia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo"><span>Mìɔùn<span class="accent">níìn</span></span></a>
+      <a href="index.html" class="accent">Back to Shop</a>
+    </nav>
+  </header>
+
+  <main class="container section-padding">
+    <header class="dashboard-header">
+      <h1>My Account</h1>
+    </header>
+
+    <div class="form-grid" style="grid-template-columns: 1fr;">
+        <section class="content-card">
+            <h2>My Orders</h2>
+            <p>View your past and current orders.</p>
+            <a href="#" class="btn-secondary" style="margin-top: 1rem;">View Order History</a>
+        </section>
+
+        <section class="content-card">
+            <h2>AI Smart Replenish (Idea #35)</h2>
+            <p class="text-secondary">Based on your purchase history, we think you might be running low on these items.</p>
+            <table class="data-table" style="margin-top: 1rem;">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Last Purchased</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="replenish-tbody">
+                <!-- Suggestions will be rendered here by JS -->
+              </tbody>
+            </table>
+        </section>
+
+        <section class="content-card">
+            <h2>My Style Board (Idea #31)</h2>
+            <p class="text-secondary">Your personal collection of curated items. Mix and match to create your perfect look.</p>
+            <div id="styleboard-grid" class="product-grid" style="margin-top: 1.5rem;">
+              <!-- Style board items will be rendered here by JS -->
+            </div>
+        </section>
+    </div>
+  </main>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/account.js"></script>
+</body>
+</html>

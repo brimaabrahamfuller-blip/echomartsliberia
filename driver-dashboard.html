@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Driver Dashboard | Mìɔùn níìn</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-driver-dashboard">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo"><span>Mìɔùn<span class="accent">níìn</span></span></a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li class="active"><a href="driver-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="driver-earnings.html"><i class="fas fa-dollar-sign"></i> Earnings</a></li>
+          <li><a href="driver-performance.html"><i class="fas fa-chart-line"></i> Performance</a></li>
+          <li><a href="driver-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="driver-login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Driver Dashboard</h1>
+        <div class="driver-status-controls">
+          <span id="driver-status" class="status-badge status-cancelled">Offline</span>
+          <button id="go-online-btn" class="btn-primary">Go Online</button>
+        </div>
+      </header>
+
+      <section class="dashboard-overview">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-dollar-sign"></i></div>
+          <div class="stat-info"><span class="stat-title">Today's Earnings</span><span id="today-earnings" class="stat-value">...</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-star"></i></div>
+          <div class="stat-info"><span class="stat-title">Rating</span><span id="driver-rating" class="stat-value">...</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-check-circle"></i></div>
+          <div class="stat-info"><span class="stat-title">Jobs Completed (Today)</span><span id="jobs-completed" class="stat-value">...</span></div>
+        </div>
+      </section>
+
+      <div class="driver-main-grid">
+        <!-- Active Job & Map Section -->
+        <section id="active-job-section" class="content-card">
+          <h2>Active Delivery</h2>
+          <div class="active-job-layout">
+            <div class="map-placeholder">
+              <img src="https://via.placeholder.com/600x400.png?text=Live+Map+View" alt="Live map placeholder">
+              <div class="route-info">
+                <p><strong>From:</strong> <span id="pickup-address">...</span></p>
+                <p><strong>To:</strong> <span id="dropoff-address">...</span></p>
+              </div>
+            </div>
+            <div class="active-job-details">
+              <h3>Order #<span id="active-order-id">...</span></h3>
+              <p>Customer: <span id="customer-name">...</span></p>
+              <div class="job-actions" style="margin-top: 1.5rem;">
+                <button class="btn-secondary"><i class="fas fa-directions"></i> Navigate</button>
+                <button id="update-job-status-btn" class="btn-primary">Mark as Picked Up</button>
+              </div>
+            </div>
+          </div>
+          <div id="no-active-job-msg" style="text-align: center; padding: 2rem;">
+            <p class="text-secondary">You have no active job. Go online to see available jobs.</p>
+          </div>
+        </section>
+
+        <!-- Available Jobs Section -->
+        <section id="available-jobs-section" class="content-card">
+          <h2>Available Jobs</h2>
+          <div id="jobs-container" class="jobs-list">
+            <!-- Job cards will be rendered here -->
+          </div>
+        </section>
+      </div>
+
+    </main>
+  </div>
+
+  <footer class="dashboard-footer">
+    <p>© 2024 Mìɔùn níìn Driver Network. All Rights Reserved.</p>
+    <nav>
+      <a href="#">Driver Safety</a>
+      <a href="#">Support</a>
+    </nav>
+  </footer>
+
+  <script src="assets/js/driver.js"></script>
+</body>
+</html>

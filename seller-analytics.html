@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Analytics | Seller Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+  <!-- Chart.js for future charting capabilities -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body id="page-seller-analytics">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="../../index.html" class="logo">
+          <img src="../../assets/imgAssets/Echomartlogo.jpg" alt="Echomart company logo">
+        </a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="seller-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="seller-products.html"><i class="fas fa-box-open"></i> Products</a></li>
+          <li><a href="seller-orders.html"><i class="fas fa-receipt"></i> Orders</a></li>
+          <li><a href="seller-promotions.html"><i class="fas fa-tags"></i> Promotions</a></li>
+          <li class="active"><a href="seller-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+          <li><a href="seller-advertising.html"><i class="fas fa-bullhorn"></i> Advertising</a></li>
+          <li><a href="seller-wholesale.html"><i class="fas fa-boxes"></i> Wholesale</a></li>
+          <li><a href="seller-drops.html"><i class="fas fa-parachute-box"></i> Drops</a></li>
+          <li><a href="seller-financing.html"><i class="fas fa-hand-holding-usd"></i> Financing</a></li>
+          <li><a href="seller-collaboration.html"><i class="fas fa-handshake"></i> Collaborate</a></li>
+          <li><a href="seller-messaging.html"><i class="fas fa-comments"></i> Messages</a></li>
+          <li><a href="seller-ai-cs.html"><i class="fas fa-headset"></i> AI Customer Service</a></li>
+          <li><a href="seller-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>Analytics</h1>
+        <div class="header-actions">
+          <p>Data from last 30 days</p>
+        </div>
+      </header>
+
+      <!-- Standard Analytics -->
+      <section id="kpi-overview" class="dashboard-overview">
+        <!-- KPI Cards will be rendered here -->
+      </section>
+
+      <div class="analytics-grid">
+        <section class="content-card">
+          <h2>Top Performing Products</h2>
+          <table class="data-table">
+            <thead><tr><th>Product</th><th>Units Sold</th><th>Revenue</th></tr></thead>
+            <tbody id="top-products-body"></tbody>
+          </table>
+        </section>
+        <section class="content-card">
+          <h2>Top Traffic Sources</h2>
+          <table class="data-table">
+            <thead><tr><th>Source</th><th>Visitors</th><th>Sales</th></tr></thead>
+            <tbody id="top-sources-body"></tbody>
+          </table>
+        </section>
+      </div>
+
+      <!-- Pro Analytics Section -->
+      <div id="pro-analytics-placeholder">
+        <section class="pro-analytics-section" style="filter: blur(4px); pointer-events: none; user-select: none; margin-top: 2rem;">
+            <div class="pro-analytics-header">
+                <h2><i class="fas fa-star"></i> Brillix Business Intelligence</h2>
+            </div>
+            <div class="pro-analytics-content">
+                <p>Unlock deeper insights into your customers and market trends.</p>
+            </div>
+        </section>
+        <div style="text-align: center; margin-top: -5rem; position: relative; z-index: 2;">
+            <button id="upgrade-to-pro" class="btn-primary" style="padding: 1rem 2rem; font-size: 1.2rem;"><i class="fas fa-lock"></i> Upgrade to Pro to Unlock</button>
+        </div>
+      </div>
+
+      <div id="pro-analytics-content" style="display: none;">
+        <section class="pro-analytics-section">
+            <div class="pro-analytics-header">
+                <h2><i class="fas fa-star"></i> Brillix Business Intelligence</h2>
+                <span class="status-badge status-live">PRO</span>
+            </div>
+            <div class="pro-analytics-content">
+                <div class="pro-analytics-grid">
+                    <!-- Customer Demographics -->
+                    <div>
+                        <h3>Customer Demographics</h3>
+                        <div id="customer-demographics">
+                            <!-- Pro content rendered here -->
+                        </div>
+                    </div>
+                    <!-- Regional Sales -->
+                    <div>
+                        <h3>Regional Sales</h3>
+                        <div id="regional-sales">
+                            <!-- Pro content rendered here -->
+                        </div>
+                    </div>
+                </div>
+                <div style="margin-top: 2rem;">
+                    <h3><i class="fas fa-magic"></i> AI-Powered Trend Forecasts</h3>
+                    <div id="ai-trends" style="margin-top: 1rem;">
+                        <!-- Pro content rendered here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="assets/js/analytics.js"></script>
+</body>
+</html>

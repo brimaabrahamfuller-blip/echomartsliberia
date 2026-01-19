@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Analytics | Ambassador Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="assets/css/dashboard.css"/>
+</head>
+<body id="page-ambassador-analytics">
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo"><span>Mìɔùn<span class="accent">níìn</span></span></a>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="ambassador-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="ambassador-tasks.html"><i class="fas fa-tasks"></i> Content Tasks</a></li>
+          <li class="active"><a href="ambassador-analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+          <li><a href="ambassador-payouts.html"><i class="fas fa-wallet"></i> Payouts</a></li>
+          <li><a href="ambassador-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-content">
+      <header class="dashboard-header">
+        <h1>My Analytics</h1>
+      </header>
+
+      <section class="dashboard-overview">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-link"></i></div>
+          <div class="stat-info"><span class="stat-title">Referral Clicks</span><span class="stat-value">1,842</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-shopping-cart"></i></div>
+          <div class="stat-info"><span class="stat-title">Referral Sales</span><span class="stat-value">48</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="color: var(--success);"><i class="fas fa-dollar-sign"></i></div>
+          <div class="stat-info"><span class="stat-title">Commission Earned</span><span class="stat-value">LRD 24,000</span></div>
+        </div>
+      </section>
+
+      <div class="analytics-grid">
+        <section class="content-card">
+          <h2>Content Performance</h2>
+          <table class="data-table">
+            <thead><tr><th>Content</th><th>Views</th><th>Engagement</th><th>Sales</th></tr></thead>
+            <tbody>
+              <tr><td>TikTok Video</td><td>15.2k</td><td>8.1%</td><td>12</td></tr>
+              <tr><td>Instagram Story</td><td>8.9k</td><td>4.5%</td><td>7</td></tr>
+              <tr><td>Facebook Post</td><td>5.1k</td><td>2.3%</td><td>4</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="content-card">
+          <h2><i class="fas fa-magic"></i> AI-Powered Insights</h2>
+          <ul class="task-list">
+            <li>
+              <div class="task-details">
+                <h3>Your audience responds best to video content.</h3>
+                <p class="text-secondary">Recommendation: Create more Reels and TikToks.</p>
+              </div>
+            </li>
+            <li>
+              <div class="task-details">
+                <h3>Posts between 6 PM - 8 PM get the highest engagement.</h3>
+                <p class="text-secondary">Recommendation: Schedule your next post for this time.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <footer class="dashboard-footer">
+    <p>© 2024 Mìɔùn níìn Ambassador Program. All Rights Reserved.</p>
+    <nav>
+      <a href="#">Understanding Your Data</a>
+      <a href="#">Support</a>
+    </nav>
+  </footer>
+
+</body>
+</html>

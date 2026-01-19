@@ -1,0 +1,262 @@
+[
+  {
+    "id": "men-001",
+    "title": "Liberian Senator Suit (Classic Blue)",
+    "price": 12000,
+    "category": "men",
+    "description": "Exude confidence and authority with this impeccably tailored Senator Suit. Made from premium breathable fabric, it's perfect for formal events, business meetings, or making a powerful statement. Features intricate embroidery along the neckline.",
+    "rating": 4.9,
+    "images": [
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&auto=format&fit=crop&dpr=2",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&auto=format&fit=crop&dpr=3"
+    ],
+    "video": "https://videos.pexels.com/video-files/854191/854191-hd_1280_720_30fps.mp4",
+    "features": ["Premium Cotton Blend", "Intricate Neckline Embroidery", "Comfort Fit"],
+    "colors": ["Classic Blue", "Black", "White"],
+    "sizes": ["M", "L", "XL", "XXL"],
+    "tags": ["featured", "bestseller"]
+  },
+  {
+    "id": "men-002",
+    "title": "Monrovia Casual Linen Shirt",
+    "price": 4500,
+    "salePrice": 3800,
+    "category": "men",
+    "description": "Stay cool and stylish in the Monrovia heat with our 100% linen casual shirt. Lightweight, breathable, and effortlessly elegant, it's the perfect choice for a weekend outing or a casual evening.",
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1593030103050-54227f8867b5?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1593030103050-54227f8867b5?w=500&auto=format&fit=crop&dpr=2",
+      "https://images.unsplash.com/photo-1593030103050-54227f8867b5?w=500&auto=format&fit=crop&dpr=3"
+    ],
+    "video": "https://videos.pexels.com/video-files/854191/854191-hd_1280_720_30fps.mp4",
+    "features": ["100% Pure Linen", "Mother of Pearl Buttons", "Relaxed Fit"],
+    "colors": ["Beige", "Sky Blue", "White"],
+    "sizes": ["S", "M", "L", "XL"],
+    "tags": ["sale"]
+  },
+  {
+    "id": "women-001",
+    "title": "Ankara Print Maxi Dress",
+    "price": 9500,
+    "category": "women",
+    "description": "Make a vibrant entrance with this stunning Ankara print maxi dress. Featuring a bold, colorful pattern and a flowing silhouette, this dress is a celebration of African heritage and modern style. Perfect for weddings, parties, or any special occasion.",
+    "rating": 4.9,
+    "images": [
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=500&auto=format&fit=crop&dpr=2",
+      "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=500&auto=format&fit=crop&dpr=3"
+    ],
+    "video": "https://videos.pexels.com/video-files/4692631/4692631-hd_1080_1920_25fps.mp4",
+    "features": ["100% Authentic Wax Print", "Floor-Length Design", "Includes Headwrap"],
+    "colors": ["Multi-color"],
+    "sizes": ["S", "M", "L", "XL"],
+    "tags": ["featured", "bestseller"]
+  },
+  {
+    "id": "women-002",
+    "title": "Hand-Beaded Lappa Skirt Set",
+    "price": 15000,
+    "category": "women",
+    "description": "An exquisite two-piece set featuring a traditional Lappa skirt and matching top. Each piece is adorned with intricate, hand-beaded details by local artisans, making it a true work of wearable art.",
+    "rating": 5.0,
+    "images": [
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&auto=format&fit=crop&dpr=2",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&auto=format&fit=crop&dpr=3"
+    ],
+    "video": "https://videos.pexels.com/video-files/4692631/4692631-hd_1080_1920_25fps.mp4",
+    "features": ["Hand-Beaded Embellishments", "Authentic Lappa Fabric", "Two-Piece Set"],
+    "colors": ["Royal Blue", "Emerald Green"],
+    "sizes": ["Custom Fit Available"],
+    "tags": ["luxury"]
+  },
+  {
+    "id": "kids-001",
+    "title": "Children's Sunday Best Suit",
+    "price": 5500,
+    "category": "kids",
+    "description": "Dress your little gentleman in his Sunday best with this adorable and comfortable suit. Made with soft, durable fabric, it's perfect for church, parties, and family gatherings.",
+    "rating": 4.8,
+    "images": [
+      "https://images.unsplash.com/photo-1519241977672-8d423358c72e?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1519241977672-8d423358c72e?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/3692634/3692634-hd_1080_1920_25fps.mp4",
+    "features": ["Soft & Breathable Fabric", "Includes Bow-Tie", "Easy-Care"],
+    "colors": ["Navy", "Grey"],
+    "sizes": ["2T", "3T", "4T", "5"],
+    "tags": []
+  },
+  {
+    "id": "shoes-001",
+    "title": "Handmade Leather Sandals",
+    "price": 6000,
+    "category": "shoes",
+    "description": "Step out in authentic Liberian style with these handmade leather sandals. Crafted by skilled artisans, they feature durable soles and a comfortable, timeless design.",
+    "rating": 4.9,
+    "images": [
+      "https://images.unsplash.com/photo-1603487742131-411a79234f29?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1603487742131-411a79234f29?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/5599639/5599639-hd_1080_1920_25fps.mp4",
+    "features": ["Genuine Liberian Leather", "Hand-stitched", "Durable Rubber Sole"],
+    "colors": ["Brown", "Black"],
+    "sizes": ["8", "9", "10", "11", "12"],
+    "tags": ["featured"]
+  },
+  {
+    "id": "accessories-001",
+    "title": "Beaded Clutch Purse",
+    "price": 3500,
+    "category": "accessories",
+    "description": "A stunning, handcrafted clutch purse adorned with vibrant beads. The perfect accessory to complement your evening wear or add a pop of color to a casual outfit.",
+    "rating": 4.8,
+    "images": [
+      "https://images.unsplash.com/photo-1566958769312-82cef41d1936?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1566958769312-82cef41d1936?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/5599639/5599639-hd_1080_1920_25fps.mp4",
+    "features": ["Hand-beaded", "Satin Lining", "Magnetic Clasp"],
+    "colors": ["Rainbow", "Gold & Black"],
+    "sizes": ["One Size"],
+    "tags": []
+  },
+  {
+    "id": "home-001",
+    "title": "Country Cloth Throw Pillow Set",
+    "price": 7000,
+    "category": "home",
+    "description": "Bring a touch of Liberian heritage into your home with this set of two throw pillows, made from authentic, handwoven Country Cloth. Each pillow tells a story of tradition and craftsmanship.",
+    "rating": 4.9,
+    "images": [
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/3772488/3772488-hd_1080_1920_25fps.mp4",
+    "features": ["Authentic Handwoven Fabric", "Set of Two", "Hypoallergenic Filling"],
+    "colors": ["Natural Tones"],
+    "sizes": ["18x18 inch"],
+    "tags": ["featured"]
+  },
+  {
+    "id": "art-001",
+    "title": "Hand-Carved Wooden Mask",
+    "price": 18000,
+    "category": "art",
+    "description": "A powerful and expressive wooden mask, hand-carved by a master artisan from the Dan tribe. This decorative piece embodies the spiritual and cultural richness of Liberia.",
+    "rating": 5.0,
+    "images": [
+      "https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/3772488/3772488-hd_1080_1920_25fps.mp4",
+    "features": ["Authentic Dan Tribe Carving", "Solid Hardwood", "Wall-Mountable"],
+    "colors": ["Dark Wood"],
+    "sizes": ["Approx. 15 inch height"],
+    "tags": ["luxury"]
+  },
+  {
+    "id": "beauty-001",
+    "title": "Pure Palm Kernel Oil",
+    "price": 1500,
+    "category": "beauty",
+    "description": "Nourish your skin and hair with 100% pure, cold-pressed Palm Kernel Oil. A traditional Liberian beauty secret for centuries, rich in antioxidants and moisturizing properties.",
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/3059913/3059913-hd_1080_1920_25fps.mp4",
+    "features": ["100% Pure & Natural", "Cold-Pressed", "For Skin & Hair"],
+    "colors": [],
+    "sizes": ["250ml"],
+    "tags": []
+  },
+  {
+    "id": "sports-001",
+    "title": "Liberia National Team Jersey",
+    "price": 6500,
+    "category": "sports",
+    "description": "Show your pride for the Lone Stars with the official Liberia National Team football jersey. Made with high-performance, moisture-wicking fabric to keep you cool on and off the pitch.",
+    "rating": 4.9,
+    "images": [
+      "https://images.unsplash.com/photo-1542766788-a2f588f447ee?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542766788-a2f588f447ee?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/7995133/7995133-hd_1080_1920_25fps.mp4",
+    "features": ["Official Replica", "Moisture-Wicking Fabric", "Athletic Fit"],
+    "colors": ["Red/White/Blue"],
+    "sizes": ["S", "M", "L", "XL"],
+    "tags": ["bestseller"]
+  },
+  {
+    "id": "electronics-001",
+    "title": "Portable Solar Power Bank",
+    "price": 8000,
+    "category": "electronics",
+    "description": "Never run out of power again. This rugged, portable power bank features a high-efficiency solar panel, perfect for charging your devices during power outages or when you're on the go.",
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/854895/854895-hd_1280_720_25fps.mp4",
+    "features": ["20,000mAh Capacity", "Solar Recharging", "Dual USB Ports", "Flashlight"],
+    "colors": ["Black", "Orange"],
+    "sizes": [],
+    "tags": ["featured"]
+  },
+  {
+    "id": "books-001",
+    "title": "The Gullah Wars: A Liberian Epic",
+    "price": 2500,
+    "category": "books",
+    "description": "A gripping historical novel by a renowned Liberian author, detailing the struggles and triumphs of the nation's founding. A must-read for any history enthusiast.",
+    "rating": 4.9,
+    "images": [
+      "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/854895/854895-hd_1280_720_25fps.mp4",
+    "features": ["Paperback", "450 Pages", "Historical Fiction"],
+    "colors": [],
+    "sizes": [],
+    "tags": []
+  },
+  {
+    "id": "food-001",
+    "title": "Artisanal Groundnut Paste",
+    "price": 1000,
+    "category": "food",
+    "description": "Rich, creamy, and all-natural groundnut paste (peanut butter), made from locally sourced Liberian peanuts. Perfect for making groundnut soup or as a delicious spread.",
+    "rating": 4.8,
+    "images": [
+      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/3059913/3059913-hd_1080_1920_25fps.mp4",
+    "features": ["All-Natural", "No Added Sugar", "Locally Sourced"],
+    "colors": [],
+    "sizes": ["500g Jar"],
+    "tags": []
+  },
+  {
+    "id": "automotive-001",
+    "title": "Heavy-Duty Motorcycle Cover",
+    "price": 4000,
+    "category": "automotive",
+    "description": "Protect your bike from the sun and rain with this heavy-duty, waterproof motorcycle cover. Features a universal fit and securing straps to withstand strong winds.",
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=500&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=500&auto=format&fit=crop&dpr=2"
+    ],
+    "video": "https://videos.pexels.com/video-files/854895/854895-hd_1280_720_25fps.mp4",
+    "features": ["Waterproof & UV-Resistant", "Universal Fit", "Includes Storage Bag"],
+    "colors": ["Black", "Silver"],
+    "sizes": [],
+    "tags": []
+  }
+]

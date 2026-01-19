@@ -1,0 +1,11 @@
+[
+  {
+    "id": "look-urban-explorer",
+    "name": "Urban Explorer",
+    "productIds": [
+      "prod_1",
+      "prod_2",
+      "prod_3"
+    ]
+  }
+]

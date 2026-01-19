@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Content Security Policy -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self'; 
+    script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; 
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; 
+    font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+    img-src 'self' https: data:;
+    connect-src 'self' http://localhost:3000;">
+
+  <title>Category | Echomart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/ai-assistant.css"/>
+</head>
+<body id="page-category">
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo"><img src="imgAssets/Echomartlogo.jpg" alt="Echomart company logo" style="height: 40px;"></a>
+      <div class="header-search">
+        <input type="search" placeholder="Search products, brands, and styles...">
+        <button class="search-icon-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+      </div>
+      <div class="header-actions">
+        <a href="community.html" class="btn-secondary"><i class="fas fa-comments"></i> Community</a>
+        <a href="cart.html" class="nav-icon-btn">Cart (<span class="cart-count">0</span>)</a>
+        <div class="header-settings">
+          <button class="theme-toggle" aria-label="Toggle color theme">
+            <i class="fas fa-sun"></i><i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section-padding-lg">
+    <h1 class="page-title" id="category-title">Category Page</h1>
+    <p class="text-secondary" style="text-align: center; margin-bottom: 3rem;">Products for this category will be displayed here.</p>
+    <div class="product-grid" id="category-product-grid">
+      <!-- Products will be rendered here -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© 2024 Echomart. All Rights Reserved.</p>
+      <p>Designed & Managed by <a href="https://brillixtechhub.com" class="accent">BrillixTechHub</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/ai-assistant.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script>
+    // Simple script to update the title based on URL parameter
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const category = params.get('category');
+      if (category) {
+        const title = category.charAt(0).toUpperCase() + category.slice(1).replace(/-/g, ' ');
+        document.getElementById('category-title').textContent = title;
+        document.title = `${title} | Echomart`;
+      }
+    });
+  </script>
+</body>
+</html>
