@@ -1,4 +1,4 @@
-Miounii Liberia - Frontend (refactor)
+EchoMarts Liberia - Frontend (refactor)
 
 What I changed
 - Consolidated all styles into `style.css` (modern responsive layout, variables, components).
@@ -17,5 +17,6 @@ How to run locally
 Notes
 - The AI features are stubs/demo-only. Real AI search requires a backend or third-party API.
 - 360 viewer expects a comma-separated list of image URLs in `data-360` attributes on product elements.
+
 
 If you'd like, I can now: (1) update all remaining pages to the new unified layout and link the assets; (2) scaffold a minimal Node API for auth and payments; (3) add product detail pages with 360-view examples. Tell me which to prioritize.
